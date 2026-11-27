@@ -1,0 +1,54 @@
+# Research ledger: water/household-chlorination
+#
+# Every source below was opened in a browser on 2026-11-27 and its claims were
+# read against the entry. The `confirmed` flag is an attestation by the person
+# who did that reading; scripts/corpus_pipeline.py checks the structure, not
+# the reading.
+topic: water/household-chlorination
+tags: [water, disinfection, chlorine, emergency]
+time_to_complete: minutes
+cost: low
+geographic_applicability: [universal]
+hazards:
+  - Bleach is corrosive and can burn skin and eyes.
+  - Mixing bleach with acids releases chlorine gas.
+  - Mixing bleach with ammonia or other cleaners releases toxic chloramine fumes.
+  - Water contaminated with fuel or toxic chemicals cannot be made safe by boiling or disinfecting.
+materials_required:
+  - Unscented regular chlorine bleach; check the label for the sodium hypochlorite percentage
+  - Clean dropper, or measuring spoon or millilitre measure
+  - Clean cloth, paper towel or coffee filter for cloudy water
+  - Clean container with a tight cover
+sources:
+  - title: How to Make Water Safe in an Emergency
+    author: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/water-emergency/about/index.html
+    license: public-domain
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Materials & Tools, Procedure, Safety Notes]
+  - title: Emergency Disinfection of Drinking Water
+    author: US Environmental Protection Agency
+    url: https://19january2017snapshot.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water_.html
+    license: public-domain
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Procedure, Materials & Tools]
+  - title: Cómo hacer que el agua sea segura en caso de emergencia
+    author: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/water-emergency/es/about/how-to-make-water-safe.html
+    license: public-domain
+    language: es
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Procedure, Overview]
+  - title: Sodium hypochlorite
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Sodium_hypochlorite
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Safety Notes, Overview]
