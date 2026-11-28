@@ -1,0 +1,13 @@
+id: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+translation_of: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+language: nl
+title: Elektronica voor kwantumbesturing
+domain: quantum
+tags:
+- kwantum
+- supergeleidende-qubits
+- besturingselektronica
+- microgolf
+difficulty: journeyman
+safety: green
+time_to_complete: hours

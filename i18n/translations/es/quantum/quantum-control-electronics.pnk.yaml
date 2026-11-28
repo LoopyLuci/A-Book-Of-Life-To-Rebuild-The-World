@@ -1,0 +1,13 @@
+id: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+translation_of: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+language: es
+title: Electrónica de control cuántico
+domain: quantum
+tags:
+- cuantica
+- qubits-superconductores
+- electronica-de-control
+- microondas
+difficulty: journeyman
+safety: green
+time_to_complete: hours
