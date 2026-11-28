@@ -15,8 +15,7 @@ permissions:
 
 jobs:
   welcome:
-    runs-on: [self-hosted, Linux, X64]
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
     steps:
       - name: Welcome first-time contributors
         uses: actions/first-interaction@v1
@@ -46,8 +45,7 @@ jobs:
             - Your safety assessment
 
   cla-check:
-    runs-on: [self-hosted, Linux, X64]
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
     # The bot records a signature by committing to the signatures file, so it
     # needs a token that may write. The workflow token is enough when no
     # personal token is configured; CLA_BOT_TOKEN takes over when it is.
@@ -69,8 +67,7 @@ jobs:
           allowlist: "dependabot[bot],github-actions[bot],LoopyLuci"
 
   label:
-    runs-on: [self-hosted, Linux, X64]
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/labeler@v5
         with:
