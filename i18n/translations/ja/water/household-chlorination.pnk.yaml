@@ -1,0 +1,13 @@
+id: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+translation_of: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+language: ja
+title: 家庭用塩素消毒
+domain: water
+tags:
+- mizu
+- shokyo
+- enso
+- kinkyu
+difficulty: apprentice
+safety: yellow
+time_to_complete: minutes
