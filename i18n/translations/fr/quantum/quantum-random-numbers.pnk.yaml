@@ -1,0 +1,13 @@
+id: pnk:01M8FX709X32SD3WEGE6PR5YZ4/quantum/quantum-random-numbers
+translation_of: pnk:01M8FX709X32SD3WEGE6PR5YZ4/quantum/quantum-random-numbers
+language: fr
+title: Génération quantique de nombres aléatoires
+domain: quantum
+tags:
+- quantique
+- nombres-aleatoires
+- entropie
+- cryptographie
+difficulty: apprentice
+safety: green
+time_to_complete: hours
