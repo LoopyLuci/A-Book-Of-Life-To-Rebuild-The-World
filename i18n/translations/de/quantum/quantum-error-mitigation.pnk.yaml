@@ -1,0 +1,13 @@
+id: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+translation_of: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+language: de
+title: Quantenfehlerminderung
+domain: quantum
+tags:
+- quanten
+- fehlerminderung
+- rauschen
+- nisq
+difficulty: master
+safety: green
+time_to_complete: hours

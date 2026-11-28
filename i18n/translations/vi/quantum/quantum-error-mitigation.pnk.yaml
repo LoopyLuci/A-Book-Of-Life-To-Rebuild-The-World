@@ -1,0 +1,13 @@
+id: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+translation_of: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+language: vi
+title: Giảm thiểu sai số lượng tử
+domain: quantum
+tags:
+- luong-tu
+- giam-thieu-sai-so
+- nhieu
+- nisq
+difficulty: master
+safety: green
+time_to_complete: hours
