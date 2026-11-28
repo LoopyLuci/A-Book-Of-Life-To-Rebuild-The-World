@@ -38,7 +38,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from datetime import date, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import yaml
@@ -52,10 +52,11 @@ SIDECARS_DIR = ROOT / "sidecars"
 SIDECAR_SUFFIX = ".pnk.yaml"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from corpus_quality import ALLOWED_LICENCES, MIN_SOURCES, REQUIRED_SECTIONS  # noqa: E402
+from corpus_quality import run as audit_run  # noqa: E402
 from new_entry import NOTICE, VALID_DOMAINS  # noqa: E402
-from ulid import new_pnk  # noqa: E402
-from corpus_quality import ALLOWED_LICENCES, MIN_SOURCES, REQUIRED_SECTIONS, run as audit_run  # noqa: E402
 from plan_topics import load_backlog  # noqa: E402
+from ulid import new_pnk  # noqa: E402
 from validate import load_schema  # noqa: E402
 
 LANGUAGE_RE = re.compile(r"^[a-z]{2}$")
@@ -408,7 +409,7 @@ def cmd_check(args) -> int:
         print(f"No research ledger at {rel(path)}. Run the brief first.")
         return 1
     ledger = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-    issues = check_ledger(ledger, topic, date.today(), online=not args.offline)
+    issues = check_ledger(ledger, topic, datetime.now(tz=UTC).astimezone().date(), online=not args.offline)
     errors = [i for i in issues if i["level"] == "error"]
     report = build_path(domain, slug) / "check.json"
     report.parent.mkdir(parents=True, exist_ok=True)
@@ -427,7 +428,7 @@ def cmd_scaffold(args) -> int:
         print("Entry files already exist; refusing to overwrite.")
         return 1
     ledger = yaml.safe_load(ledger_path(domain, slug).read_text(encoding="utf-8")) or {}
-    issues = check_ledger(ledger, topic, date.today(), online=not args.offline)
+    issues = check_ledger(ledger, topic, datetime.now(tz=UTC).astimezone().date(), online=not args.offline)
     if any(i["level"] == "error" for i in issues):
         print("The ledger does not pass check; nothing was written.")
         print_issues(issues)
