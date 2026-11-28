@@ -1,0 +1,49 @@
+# Research ledger: quantum/quantum-random-numbers
+#
+# Every source below was opened in the built-in browser on 2026-11-27 and its
+# claims were read against the entry. The `confirmed` flag is an attestation by
+# the person who did that reading; scripts/corpus_pipeline.py checks the
+# structure, not the reading. The en.wikipedia address "Quantum random number
+# generator" redirects to the hardware random number generator article, so that
+# article is cited. The NIST source is a US federal page, public-domain.
+topic: quantum/quantum-random-numbers
+tags: [quantum, random-numbers, entropy, trng, cryptography]
+time_to_complete: hours
+cost: low
+geographic_applicability: [universal]
+hazards:
+  - "Low-entropy output: cryptographic algorithms that use low-entropy random numbers can be completely broken."
+  - "Statistical tests alone do not validate an entropy source. Validation is a separate step, under the NIST SP 800-90B tests."
+sources:
+  - title: Hardware random number generator
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Hardware_random_number_generator
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure, Materials & Tools]
+  - title: Randomness extractor
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Randomness_extractor
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Procedure, Materials & Tools]
+  - title: Random Bit Generation
+    author: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/projects/random-bit-generation
+    license: public-domain
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure, Safety Notes]
+  - title: Zufallszahlengenerator
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Zufallszahlengenerator
+    license: CC-BY-SA-4.0
+    language: de
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview]
