@@ -1,0 +1,64 @@
+id: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+title: Quantum Control Electronics
+domain: quantum
+tags:
+- quantum
+- superconducting-qubits
+- control-electronics
+- microwave-control
+difficulty: journeyman
+safety: green
+time_to_complete: hours
+cost: low
+hazards:
+- 'Cryogenic stages: superconducting qubits sit on a stage near 10 mK inside a cryostat.
+  Only trained staff operate cryostats, under the manufacturer''s procedures.'
+- 'Microwave control hardware: this entry gives no wiring, powering or operating steps
+  for it.'
+yield: ''
+season: ''
+storage: ''
+resource_budget:
+  batch: ''
+  labor_hours: 0
+  energy_kwh: 0
+  water_liters: 0
+lifespan: ''
+maintenance: ''
+limits: []
+prerequisites: []
+materials_required: []
+tools_required: []
+links: []
+geographic_applicability:
+- universal
+language: en
+media: []
+sources:
+- title: Superconducting quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Superconducting_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+- title: Arbitrary waveform generator
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Arbitrary_waveform_generator
+  license: CC-BY-SA-4.0
+  language: en
+- title: In-phase and quadrature components
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/In-phase_and_quadrature_components
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantencomputer
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantencomputer
+  license: CC-BY-SA-4.0
+  language: de
+- title: Flux Quantum Electronics
+  author: National Institute of Standards and Technology
+  url: https://www.nist.gov/programs-projects/flux-quantum-electronics
+  license: public-domain
+  language: en
+verification:
+  status: draft
