@@ -1,0 +1,13 @@
+id: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+translation_of: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+language: pt
+title: Cloração doméstica
+domain: water
+tags:
+- agua
+- desinfecao
+- cloro
+- emergencia
+difficulty: apprentice
+safety: yellow
+time_to_complete: minutes
