@@ -15,7 +15,7 @@ sources:
   - title: 米陸軍 FM 21-76 サバイバルマニュアル
     license: original
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, arid, tropical, arctic]
 language: ja

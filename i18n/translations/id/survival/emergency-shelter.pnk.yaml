@@ -14,7 +14,7 @@ tools_required: []
 sources:
   - title: Manual Bertahan Hidup US Army FM 21-76
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, arid, tropical, arctic]
 language: id

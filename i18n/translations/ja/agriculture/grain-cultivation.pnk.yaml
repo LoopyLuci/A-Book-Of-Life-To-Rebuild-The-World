@@ -17,7 +17,7 @@ sources:
   - title: USDA 小粒穀物マニュアル
     license: original
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: ja

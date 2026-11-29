@@ -15,7 +15,7 @@ sources:
   - title: FAO Biyogaz El Kitabı
   - title: GTZ Biyogaz Derlemesi
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability:
   - temperate

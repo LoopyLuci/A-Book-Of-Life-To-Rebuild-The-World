@@ -18,7 +18,7 @@ tools_required: []
 sources:
 - title: Traditional papermaking methods
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-08'
 links: []
 geographic_applicability:

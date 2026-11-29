@@ -20,7 +20,7 @@ tools_required: []
 sources:
 - title: FAO Small-Scale Milling
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-12'
 links:
 - pnk:01HZX0K8J9Q7R3VY6T2M4B8N25/agriculture/grain-cultivation

@@ -20,7 +20,7 @@ tools_required: []
 sources:
 - title: Traditional metallurgy methods
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-03-25'
 links:
 - pnk:01HZX0K8J9Q7R3VY6T2M4B8N32/materials/blacksmithing

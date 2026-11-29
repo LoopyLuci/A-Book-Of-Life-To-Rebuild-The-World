@@ -19,7 +19,7 @@ sources:
 - title: US DOE Battery Handbook
 - title: US Army Battery Manual
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-05-01'
 links: []
 geographic_applicability:

@@ -15,7 +15,7 @@ sources:
 - title: Руководство ФАО по биогазу
 - title: Дайджест GTZ по биогазу
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: ru

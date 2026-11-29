@@ -14,7 +14,7 @@ tools_required: []
 sources:
   - title: Manuale della Marina USA sulla fabbricazione del ferro
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: it

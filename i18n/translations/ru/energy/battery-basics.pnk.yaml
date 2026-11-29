@@ -15,7 +15,7 @@ sources:
 - title: Справочник Министерства энергетики США по аккумуляторам
 - title: Руководство армии США по аккумуляторам
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ru

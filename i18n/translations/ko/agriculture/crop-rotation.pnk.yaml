@@ -15,7 +15,7 @@ sources:
   - title: USDA 작물 윤작 가이드
   - title: FAO 지속가능 농업
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ko

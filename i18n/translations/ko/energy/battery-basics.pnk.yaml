@@ -15,7 +15,7 @@ sources:
   - title: US DOE 배터리 핸드북
   - title: US Army 배터리 매뉴얼
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ko

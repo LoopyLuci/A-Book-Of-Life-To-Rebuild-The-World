@@ -15,7 +15,7 @@ sources:
   - title: 伝統的なレンガ製造方法
     license: original
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ja

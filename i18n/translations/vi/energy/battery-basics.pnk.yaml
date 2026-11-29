@@ -15,7 +15,7 @@ sources:
   - title: Sổ tay Pin của US DOE
   - title: Sổ tay Pin của US Army
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: vi

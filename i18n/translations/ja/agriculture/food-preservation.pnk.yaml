@@ -17,7 +17,7 @@ sources:
   - title: FAO 食品保存マニュアル
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ja
