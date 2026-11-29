@@ -90,6 +90,9 @@ to the original entry id.
    id: pnk:.../domain/slug
    translation_of: pnk:.../domain/slug
    language: es
+   verification:
+     status: draft
+     notes: "Machine translation of the English entry, not reviewed by a speaker. Review pending."
    ```
 4. They run `python scripts/validate_i18n.py` to check coverage.
 5. They run `python scripts/build_i18n.py` to build the per-language indexes.
@@ -111,6 +114,12 @@ to the original entry id.
   and hyphens. For a language that does not write in the Latin alphabet, use a
   romanised form rather than the native script.
 - **Safety levels never change.** A red entry stays red in every language.
+- **Mark a machine translation.** A translation that no fluent speaker has
+  checked gets `verification.status: draft` and the note
+  `Machine translation of the English entry, not reviewed by a speaker. Review pending.` A status past `draft` (`peer-reviewed`,
+  `field-tested`) needs a named human reviewer in `reviewers` or `tested_by`.
+  `TBD` and similar placeholders do not count. `scripts/validate_i18n.py`
+  fails the check otherwise.
 
 ## Building
 
