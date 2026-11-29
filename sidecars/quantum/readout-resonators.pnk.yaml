@@ -11,11 +11,8 @@ safety: green
 time_to_complete: hours
 cost: low
 hazards:
-- 'Cryogenic stages: superconducting qubits and their readout resonators sit on a
-  stage near 10 mK inside a cryostat. Only trained staff operate cryostats, under
-  the manufacturer''s procedures.'
-- 'Microwave readout hardware: this entry gives no wiring, powering or operating steps
-  for it.'
+- 'Cryogenic stages: superconducting qubits and their readout resonators sit on a stage near 10 mK inside a cryostat. Only trained staff operate cryostats, under the manufacturer''s procedures.'
+- 'Microwave readout hardware: this entry gives no wiring, powering or operating steps for it.'
 yield: ''
 season: ''
 storage: ''

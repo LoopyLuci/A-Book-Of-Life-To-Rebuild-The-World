@@ -12,10 +12,8 @@ safety: green
 time_to_complete: hours
 cost: low
 hazards:
-- 'Low-entropy output: cryptographic algorithms that use low-entropy random numbers
-  can be completely broken.'
-- Statistical tests alone do not validate an entropy source. Validation is a separate
-  step, under the NIST SP 800-90B tests.
+- 'Low-entropy output: cryptographic algorithms that use low-entropy random numbers can be completely broken.'
+- Statistical tests alone do not validate an entropy source. Validation is a separate step, under the NIST SP 800-90B tests.
 yield: ''
 season: ''
 storage: ''

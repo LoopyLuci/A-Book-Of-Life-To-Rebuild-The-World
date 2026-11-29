@@ -12,12 +12,9 @@ safety: green
 time_to_complete: hours
 cost: low
 hazards:
-- 'Cryogenic operation: superconducting qubits must be cooled to ultra-cold temperatures.
-  Only trained staff operate cryostats, under the manufacturer''s procedures.'
+- 'Cryogenic operation: superconducting qubits must be cooled to ultra-cold temperatures. Only trained staff operate cryostats, under the manufacturer''s procedures.'
 - 'Fabrication and test: this entry gives no fabrication, wiring or test steps.'
-- A design with a small Josephson-to-charging energy ratio is sensitive to charge
-  noise, and one with too little anharmonicity cannot be addressed selectively. Check
-  the design against a primary source.
+- A design with a small Josephson-to-charging energy ratio is sensitive to charge noise, and one with too little anharmonicity cannot be addressed selectively. Check the design against a primary source.
 yield: ''
 season: ''
 storage: ''

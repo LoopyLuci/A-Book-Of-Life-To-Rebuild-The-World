@@ -11,10 +11,8 @@ safety: green
 time_to_complete: hours
 cost: low
 hazards:
-- Probabilistic error cancellation needs sampling overhead that scales exponentially
-  with error rates, so it suits only low-noise circuits.
-- A mitigation method used outside its range can give a result that looks more precise
-  than it is. Check results against a primary source.
+- Probabilistic error cancellation needs sampling overhead that scales exponentially with error rates, so it suits only low-noise circuits.
+- A mitigation method used outside its range can give a result that looks more precise than it is. Check results against a primary source.
 yield: ''
 season: ''
 storage: ''
