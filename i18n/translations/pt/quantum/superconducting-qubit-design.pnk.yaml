@@ -1,0 +1,42 @@
+id: pnk:01M8FX5C7MWAVF39283E68K3XG/quantum/superconducting-qubit-design
+translation_of: pnk:01M8FX5C7MWAVF39283E68K3XG/quantum/superconducting-qubit-design
+language: pt
+title: Projeto de qubits supercondutores
+domain: quantum
+tags:
+- quantico
+- qubits-supercondutores
+- transmon
+- projeto-qubit
+difficulty: master
+safety: green
+time_to_complete: hours
+sources:
+- title: Transmon
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Transmon
+  license: CC-BY-SA-4.0
+  language: en
+- title: Josephson effect
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Josephson_effect
+  license: CC-BY-SA-4.0
+  language: en
+- title: Josephson-Effekt
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Josephson-Effekt
+  license: CC-BY-SA-4.0
+  language: de
+- title: Circuit quantum electrodynamics
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Circuit_quantum_electrodynamics
+  license: CC-BY-SA-4.0
+  language: en
+- title: Superconducting quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Superconducting_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+verification:
+  status: draft
+  notes: "Machine translation of the English entry, not reviewed by a speaker. Review pending."
