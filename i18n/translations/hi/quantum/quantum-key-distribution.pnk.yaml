@@ -11,3 +11,27 @@ tags:
 difficulty: journeyman
 safety: green
 time_to_complete: hours
+sources:
+- title: Quantum key distribution
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Quantum_key_distribution
+  license: CC-BY-SA-4.0
+  language: en
+- title: BB84
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/BB84
+  license: CC-BY-SA-4.0
+  language: en
+- title: One-time pad
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/One-time_pad
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantenschlüsselaustausch
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantenschl%C3%BCsselaustausch
+  license: CC-BY-SA-4.0
+  language: de
+verification:
+  status: draft
+  notes: "Machine translation of the English entry, not reviewed by a speaker. Review pending."
