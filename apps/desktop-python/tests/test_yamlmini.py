@@ -60,7 +60,7 @@ def test_keeps_identifiers_with_colons_intact() -> None:
 
 
 def test_ignores_comments() -> None:
-    document = "# a comment\nsite_name: \"Name\"  # trailing comment\n"
+    document = '# a comment\nsite_name: "Name"  # trailing comment\n'
     assert yamlmini.parse_yaml(document) == {"site_name": "Name"}
 
 
@@ -83,11 +83,67 @@ def test_rejects_unsupported_constructs() -> None:
         yamlmini.parse_yaml("a: [1, 2\n")
 
 
+@pytest.mark.parametrize(
+    ("document", "expected"),
+    [
+        (
+            "hazards:\n- Probabilistic error cancellation needs\n  sampling overhead.\n",
+            {"hazards": ["Probabilistic error cancellation needs sampling overhead."]},
+        ),
+        (
+            "hazards:\n- 'Cryogenic stages: near 10 mK.\n  Only staff, under the manufacturer''s"
+            " procedures.'\n- next\n",
+            {
+                "hazards": [
+                    "Cryogenic stages: near 10 mK. Only staff, under the manufacturer's procedures.",
+                    "next",
+                ]
+            },
+        ),
+        ('a: "one\n  two"\n', {"a": "one two"}),
+        ("a: 'one\n\n  two'\n", {"a": "one\ntwo"}),
+        ("a: 'one\n  two'  # note\n", {"a": "one two"}),
+        (
+            "summary: first part\n  second part\nnext: 1\n",
+            {"summary": "first part second part", "next": 1},
+        ),
+        (
+            "items:\n  - name: 'a\n      b'\n    size: 2\n",
+            {"items": [{"name": "a b", "size": 2}]},
+        ),
+    ],
+)
+def test_joins_continued_scalars_like_yaml(document: str, expected: object) -> None:
+    assert yamlmini.parse_yaml(document) == expected
+    yaml = pytest.importorskip("yaml")
+    assert yaml.safe_load(document) == expected
+
+
+@pytest.mark.parametrize(
+    "document",
+    [
+        "a: 'one\n  # not a comment here\n  two'\n",
+        "a: 'one\n  two\n",
+        "a: 'one\n  two' extra\n",
+        'a: "one\\\n  two"\n',
+    ],
+)
+def test_rejects_continuations_it_cannot_follow_exactly(document: str) -> None:
+    with pytest.raises(yamlmini.YamlParseError):
+        yamlmini.parse_yaml(document)
+
+
 def test_agrees_with_pyyaml_on_the_repository() -> None:
-    """The bundled reader parses every catalogue of the repository like PyYAML."""
+    """The bundled reader parses every sidecar, translations included, like PyYAML.
+
+    The English sidecars and the UI string files are covered too. Translated
+    sidecars are the ones most often wrapped by a generator, so they are checked
+    as well.
+    """
     yaml = pytest.importorskip("yaml")
     root = find_repo_root(Path(__file__).resolve())
     files = sorted((root / "sidecars").rglob("*.pnk.yaml"))
+    files += sorted((root / "i18n" / "translations").rglob("*.pnk.yaml"))
     files += sorted((root / "i18n" / "strings").glob("*.yaml"))
     assert files
     for path in files:

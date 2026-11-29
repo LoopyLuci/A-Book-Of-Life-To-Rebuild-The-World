@@ -11,7 +11,8 @@ application in ``apps/web-ts/scripts/lib/yaml.mjs``:
   indentation as their key,
 * sequences of mappings (``- title: X`` followed by ``  license: Y``),
 * flow sequences (``[a, b, c]``) and flow mappings (``{a: 1}``),
-* plain, single-quoted and double-quoted scalars,
+* plain, single-quoted and double-quoted scalars, which may continue onto
+  more-indented lines and are folded the way YAML folds them,
 * ``null`` / ``~``, booleans, integers and floats,
 * whole-line and trailing ``#`` comments.
 
@@ -42,12 +43,19 @@ class YamlParseError(ValueError):
 
 @dataclass(frozen=True)
 class _Line:
-    """One significant (non-blank, non-comment) line of a document."""
+    """One significant (non-blank, non-comment) line of a document.
+
+    ``blank_before`` counts the empty lines just before this line, and
+    ``comment_before`` says whether a comment line came just before it.
+    Both matter when a scalar continues onto this line.
+    """
 
     indent: int
     text: str
     raw: str
     number: int
+    blank_before: int = 0
+    comment_before: bool = False
 
 
 @dataclass
@@ -100,16 +108,29 @@ def parse_yaml_mapping(source: str) -> dict[str, Any]:
 def _read_lines(source: str) -> list[_Line]:
     """Split a document into its significant lines."""
     lines: list[_Line] = []
+    blanks = 0
+    comment = False
     for number, raw in enumerate(source.splitlines(), start=1):
         if not raw.strip():
+            blanks += 1
             continue
         text = _strip_comment(raw).strip()
         if not text:
-            continue
-        if text.startswith("#"):
+            comment = True
             continue
         indent = len(raw) - len(raw.lstrip(" "))
-        lines.append(_Line(indent=indent, text=text, raw=raw.rstrip(), number=number))
+        lines.append(
+            _Line(
+                indent=indent,
+                text=text,
+                raw=raw.rstrip(),
+                number=number,
+                blank_before=blanks,
+                comment_before=comment,
+            )
+        )
+        blanks = 0
+        comment = False
     return lines
 
 
@@ -147,7 +168,7 @@ def _parse_block(lines: list[_Line], state: _State, indent: int) -> Any:
     if _split_key(line.text) is not None:
         return _parse_mapping(lines, state, indent)
     state.index += 1
-    return _parse_scalar(line.text)
+    return _parse_value(lines, state, line.text, indent - 1)
 
 
 def _is_sequence_item(text: str) -> bool:
@@ -174,7 +195,7 @@ def _parse_mapping(lines: list[_Line], state: _State, indent: int) -> dict[str, 
         mapping[key] = (
             _parse_child_block(lines, state, indent)
             if rest == ""
-            else _parse_scalar(rest)
+            else _parse_value(lines, state, rest, indent)
         )
     return mapping
 
@@ -209,7 +230,7 @@ def _parse_sequence(lines: list[_Line], state: _State, indent: int) -> list[Any]
         if parts is not None and PLAIN_KEY.match(parts[0]):
             items.append(_parse_inline_mapping(lines, state, content_column, parts))
             continue
-        items.append(_parse_scalar(rest))
+        items.append(_parse_value(lines, state, rest, indent))
     return items
 
 
@@ -230,7 +251,7 @@ def _parse_inline_mapping(
     mapping[key] = (
         _parse_child_block(lines, state, indent)
         if rest == ""
-        else _parse_scalar(rest)
+        else _parse_value(lines, state, rest, indent)
     )
     while state.index < len(lines):
         line = lines[state.index]
@@ -244,9 +265,82 @@ def _parse_inline_mapping(
         mapping[key] = (
             _parse_child_block(lines, state, indent)
             if rest == ""
-            else _parse_scalar(rest)
+            else _parse_value(lines, state, rest, indent)
         )
     return mapping
+
+
+def _parse_value(lines: list[_Line], state: _State, text: str, parent_indent: int) -> Any:
+    """Parse a scalar that starts on the line just consumed.
+
+    *parent_indent* is the indentation of the key or ``-`` that owns the value.
+    A scalar that continues onto more-indented lines is joined first.
+    """
+    if text[:1] in ("|", ">"):
+        raise YamlParseError(f'block scalars are not supported: "{text}"')
+    if text[:1] in ("[", "{"):
+        return _parse_scalar(text)
+    quote = text[:1] if text[:1] in ("'", '"') else ""
+    if quote and _closing_quote(text, quote) != -1:
+        return _parse_scalar(text)
+    return _parse_scalar(_join_continuation(lines, state, text, parent_indent, quote))
+
+
+def _closing_quote(text: str, quote: str) -> int:
+    """Index of the quote that closes the scalar opened at ``text[0]``, or -1."""
+    index = 1
+    while index < len(text):
+        char = text[index]
+        if quote == '"' and char == "\\":
+            index += 2
+            continue
+        if char == quote:
+            if quote == "'" and text[index + 1 : index + 2] == "'":
+                index += 2
+                continue
+            return index
+        index += 1
+    return -1
+
+
+def _join_continuation(
+    lines: list[_Line], state: _State, text: str, parent_indent: int, quote: str
+) -> str:
+    """Join the lines that continue a scalar, using YAML's folding rule.
+
+    A line break between two lines of text becomes one space, and every empty
+    line between them becomes a line break. Spaces at the ends of the joined
+    lines are dropped. A quoted scalar ends at its closing quote, and a comment
+    may follow that quote. Comment lines inside a scalar are not supported and
+    raise, because the reader drops comment lines before it sees them.
+    """
+    assembled = text.rstrip()
+    while state.index < len(lines) and lines[state.index].indent > parent_indent:
+        line = lines[state.index]
+        if line.comment_before:
+            raise YamlParseError(f'a comment inside a scalar is not supported near "{line.text}"')
+        separator = "\n" * line.blank_before if line.blank_before else " "
+        if not quote:
+            if _is_sequence_item(line.text) or _split_key(line.text) is not None:
+                break
+            assembled = assembled + separator + line.text
+            state.index += 1
+            continue
+        if quote == '"' and assembled.endswith("\\"):
+            raise YamlParseError("a double-quoted scalar cannot continue after a backslash")
+        candidate = assembled + separator + line.raw.strip()
+        state.index += 1
+        close = _closing_quote(candidate, quote)
+        if close == -1:
+            assembled = candidate
+            continue
+        trailing = candidate[close + 1 :].strip()
+        if trailing and not trailing.startswith("#"):
+            raise YamlParseError(f'unexpected text after the quoted scalar: "{trailing}"')
+        return candidate[: close + 1]
+    if quote:
+        raise YamlParseError(f'unterminated quoted scalar near "{text}"')
+    return assembled
 
 
 def _split_key(text: str) -> tuple[str, str] | None:
