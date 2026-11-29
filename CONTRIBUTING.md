@@ -124,6 +124,8 @@ them, each with a coverage target. UI strings live in
 - Keep numbers, units, standard numbers and safety levels exactly as they
   are. Translate the words around them, never the values.
 - Keep the em dashes and the "—" placeholders in the Verification block.
+- Mark a machine translation as `verification.status: draft` with the standard
+  note. The full rule is in [`i18n/README.md`](i18n/README.md).
 - A translation may be shorter than the original if the language is more
   compact, but it must not omit a step or a hazard.
 - Coverage is checked by `python scripts/validate_i18n.py`, which fails when a

@@ -17,6 +17,8 @@ I18N_DIR = ROOT / "i18n"
 STRINGS_DIR = I18N_DIR / "strings"
 TRANSLATIONS_DIR = I18N_DIR / "translations"
 SCHEMA_PATH = ROOT / "schemas" / "sidecar.schema.json"
+REVIEW_BASELINE_PATH = I18N_DIR / "review-baseline.txt"
+PLACEHOLDER_NAMES = {"", "tbd", "todo", "unknown", "-", "\u2014"}
 
 LANGS = ["es", "fr", "de", "pt", "hi", "ar", "sw", "zh", "nl", "ru", "it", "ja", "ko", "vi", "tr", "id"]
 COVERAGE_TARGETS = {
@@ -24,6 +26,33 @@ COVERAGE_TARGETS = {
     "hi": 0.8, "ar": 0.8, "sw": 0.6, "zh": 0.8, "ru": 0.4, "nl": 0.3, "it": 0.3,
     "ja": 0.4, "ko": 0.25, "vi": 0.3, "tr": 0.3, "id": 0.3,
 }
+
+
+def review_problem(verification: dict) -> str | None:
+    """Say why a status past draft is not backed by a named human reviewer."""
+    status = verification.get("status")
+    if status == "draft":
+        return None
+    reviewers = verification.get("reviewers") or []
+    if isinstance(reviewers, str):
+        reviewers = [reviewers]
+    names = [str(name) for name in reviewers]
+    if verification.get("tested_by"):
+        names.append(str(verification["tested_by"]))
+    if any(name.strip().lower() not in PLACEHOLDER_NAMES for name in names):
+        return None
+    return (
+        f"status {status!r} needs a named human reviewer in verification.reviewers "
+        "or verification.tested_by; set status to draft until one is named"
+    )
+
+
+def load_review_baseline() -> set[str]:
+    """Sidecars grandfathered before the reviewer rule, one path per line."""
+    if not REVIEW_BASELINE_PATH.exists():
+        return set()
+    lines = REVIEW_BASELINE_PATH.read_text(encoding="utf-8").splitlines()
+    return {line.strip() for line in lines if line.strip() and not line.startswith("#")}
 
 
 def _load_canonical_ids() -> set[str]:
@@ -37,6 +66,7 @@ def _load_canonical_ids() -> set[str]:
 
 def main() -> int:
     canonical = _load_canonical_ids()
+    baseline = load_review_baseline()
     if not canonical:
         print("No canonical entries found.")
         return 1
@@ -78,6 +108,10 @@ def main() -> int:
                 data = yaml.safe_load(f)
             for err in validator.iter_errors(data):
                 errors.append(f"{sidecar_path}: {err.json_path}: {err.message}")
+            rel = sidecar_path.relative_to(ROOT).as_posix()
+            problem = review_problem(data.get("verification") or {})
+            if problem and rel not in baseline:
+                errors.append(f"{sidecar_path}: verification: {problem}")
             tid = data.get("translation_of") or data.get("id")
             if tid in canonical:
                 translated_ids.add(tid)

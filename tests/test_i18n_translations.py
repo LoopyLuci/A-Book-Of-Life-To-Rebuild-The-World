@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from scripts.validate_i18n import COVERAGE_TARGETS, LANGS
+from scripts.validate_i18n import COVERAGE_TARGETS, LANGS, load_review_baseline, review_problem
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSLATIONS_DIR = ROOT / "i18n" / "translations"
@@ -94,3 +94,30 @@ def test_coverage_meets_the_target(language):
         f"{language}: coverage {coverage:.1%} is below the "
         f"{COVERAGE_TARGETS[language]:.0%} target"
     )
+
+
+def test_draft_needs_no_reviewer():
+    assert review_problem({"status": "draft"}) is None
+
+
+def test_peer_review_needs_a_named_reviewer():
+    assert review_problem({"status": "peer-reviewed", "reviewers": ["Ana Ruiz"]}) is None
+    assert review_problem({"status": "peer-reviewed"}) is not None
+    assert review_problem({"status": "peer-reviewed", "reviewers": ["TBD"]}) is not None
+
+
+def test_field_test_needs_a_named_tester():
+    assert review_problem({"status": "field-tested", "tested_by": "Community Team Alpha"}) is None
+    assert review_problem({"status": "field-tested", "tested_by": "\u2014"}) is not None
+
+
+def test_every_non_draft_translation_names_a_reviewer_or_is_grandfathered():
+    baseline = load_review_baseline()
+    offenders = []
+    for sidecar in TRANSLATIONS_DIR.rglob("*.pnk.yaml"):
+        with sidecar.open("r", encoding="utf-8") as handle:
+            data = yaml.safe_load(handle)
+        rel = sidecar.relative_to(ROOT).as_posix()
+        if review_problem(data.get("verification") or {}) and rel not in baseline:
+            offenders.append(rel)
+    assert not offenders, f"non-draft translations without a named reviewer: {offenders}"
