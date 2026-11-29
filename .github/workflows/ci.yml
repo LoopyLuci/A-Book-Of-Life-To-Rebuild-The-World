@@ -38,9 +38,11 @@ jobs:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     steps:
       - uses: actions/checkout@v4
-      - uses: DavidAnson/markdownlint-cli2-action@v16
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4.4.0
         with:
-          globs: "domains/**/*.md"
+          node-version: "22"
+      - name: Markdown lint, pinned to the versions the local pipeline uses
+        run: npx --yes --package=markdownlint-cli2@0.13.0 --package=markdownlint@0.34.0 markdownlint-cli2 "domains/**/*.md"
 
   link-check:
     runs-on: [self-hosted, Linux, X64]
