@@ -39,16 +39,16 @@ Hasilnya adalah alat, senjata, perangkat keras, dan pengikat.
 1. Panaskan logam sampai jingga terang (1,100°C).
 2. Angkat; langsung palu.
 3. Panaskan ulang saat berubah merah ceri (di bawah 800°C).
-4. Bentuk logam dengan menarik, memupuk, menekuk, atau memaku.
+4. Bentuk logam dengan menarik, menebalkan, menekuk, atau melubangi.
 
 ### Menarik Logam
 1. Panaskan satu bagian.
 2. Palu pada tanduk atau bidang landasan, dengan pukulan tegak lurus arah panjang.
 3. Putar 90° di antara pukulan agar penampangnya tetap persegi.
 
-### Memupuk Logam
+### Menebalkan Ujung
 1. Panaskan ujungnya.
-2. Pukul ke bawah onto landasan; ketebalan bertambah, panjang berkurang.
+2. Pukul ke bawah ke landasan; ketebalan bertambah, panjang berkurang.
 
 ### Mengelas (Tempa Las)
 1. Panaskan kedua bagian sampai kuning putih (1,300°C).
@@ -59,7 +59,7 @@ Hasilnya adalah alat, senjata, perangkat keras, dan pengikat.
 
 1. **Anil:** panaskan sampai merah, dinginkan perlahan di abu.
 2. **Normalisasi:** panaskan sampai merah, dinginkan di udara.
-3. **Hardening:** panaskan sampai merah, celupkan di minyak atau air.
+3. **Pengerasan:** panaskan sampai merah, celupkan di minyak atau air.
 4. **Temper:** panaskan kembali ke 200–300°C (warna jerami sampai ungu), lalu dinginkan.
 
 ## Catatan Keselamatan
@@ -74,7 +74,7 @@ Hasilnya adalah alat, senjata, perangkat keras, dan pengikat.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-03-28
 
 ## Sumber

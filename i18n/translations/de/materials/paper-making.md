@@ -65,7 +65,7 @@ beaten into pulp, then pressed and dried.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-08
 
 ## Sources

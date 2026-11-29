@@ -59,7 +59,7 @@ Saved seed preserves genetic diversity and independence. Open-pollinated
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-08
 
 ## Sources

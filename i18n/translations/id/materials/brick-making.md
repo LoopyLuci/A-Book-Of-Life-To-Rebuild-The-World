@@ -49,7 +49,7 @@ bangunan yang awet — rumah, kiln, tungku, dan cerobong.
 ### Pembakaran
 
 1. Bangun clamp: susun bata dengan celah untuk api.
-2. Tutupi lumpur; sisakan saluran udara di dasar.
+2. Tutupi dengan lumpur; sisakan saluran udara di dasar.
 3. Bakar perlahan selama 24 jam; puncak pada 900–1,000°C.
 4. Dinginkan 2 hari sebelum dibuka.
 
@@ -69,7 +69,7 @@ bangunan yang awet — rumah, kiln, tungku, dan cerobong.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-04-03
 
 ## Sumber

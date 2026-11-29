@@ -19,10 +19,10 @@ costruzioni durevoli — case, forni, fornaci, camini.
 ## Materiali e strumenti
 
 - Argilla (prova: si arrotola in un serpente liscio senza spaccature)
-- Sabbia (corretto)
+- Sabbia (correttivo)
 - Acqua
 - Stampi in legno
-- Forno a muffola o pinza
+- Fornace o catasta di cottura
 
 ## Procedura
 
@@ -48,7 +48,7 @@ costruzioni durevoli — case, forni, fornaci, camini.
 
 ### Cottura
 
-1. Prepara una pinza: impila i mattoni lasciando spazi per il fuoco.
+1. Prepara una catasta di cottura: impila i mattoni lasciando spazi per il fuoco.
 2. Copri con fango; lascia canali d'aria alla base.
 3. Cuoci lentamente per 24 ore; picco a 900–1,000°C.
 4. Lascia raffreddare 2 giorni prima di aprire.
@@ -63,13 +63,13 @@ costruzioni durevoli — case, forni, fornaci, camini.
 
 - **Pericolo giallo:** Polvere di silice nell'argilla — indossa una maschera
   quando misceli all'asciutto.
-- La cottura in pinza libera fumo e CO — tieniti lontano dalle abitazioni.
+- La cottura in catasta libera fumo e CO — tieniti lontano dalle abitazioni.
 - Non usare mattoni di provenienza ignota su superfici a contatto con
   alimenti.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-04-03
 
 ## Fonti

@@ -18,7 +18,7 @@ nhiệt với mặt đất, chắn gió, đẩy mưa ra, giữ nhiệt.
 
 ## Vật liệu & Dụng cụ
 
-- Vật liệu vụng về (cành, lá, cỏ)
+- Vật liệu rời (cành, lá, cỏ)
 - Dây thừng (xem [Dây thừng & sợi](../../../../domains/survival/rope-cordage.md))
 - Dao hoặc đá sắc nhọn
 - Vị trí có vật chắn gió tự nhiên (đá, cây, sườn núi)
@@ -27,15 +27,15 @@ nhiệt với mặt đất, chắn gió, đẩy mưa ra, giữ nhiệt.
 
 ### Lánh trại tựa
 
-1. Tìm một cọc sống (cành thẳng dài 3–4 m).
+1. Tìm một xà nóc (cành thẳng dài 3–4 m).
 2. Cài một đầu vào kẽ cây hoặc vào đá; chống đầu kia bằng một cọc hình chữ Y.
-3. Dựng các cành nghiêng 45° vào cọc sống để tạo thành bức tường.
+3. Dựng các cành nghiêng 45° vào xà nóc để tạo thành bức tường.
 4. Phủ bằng lá, rêu hoặc vỏ cây. Xếp dày — tối thiểu 30 cm.
 5. Dựng một tường phản xạ lửa bằng gỗ cách miệng lánh 1 m.
 
-### Lánh trại vụng về
+### Lánh trại bằng vật liệu rời
 
-1. Dựng khung chữ A bằng hai cọc ngả và một cọc sống.
+1. Dựng khung chữ A bằng hai cành chạc và một xà nóc.
 2. Chất lá và cành thành lớp dày 1 m ở cả hai phía.
 3. Nhồi lá khô vào phía trong để cách nhiệt.
 4. Bò vào bằng chân trước; bịt cửa ra bằng một bó lá.
@@ -45,7 +45,7 @@ nhiệt với mặt đất, chắn gió, đẩy mưa ra, giữ nhiệt.
 1. Tìm một đống tuyết sâu ít nhất 2 m.
 2. Đào một hầm dài 1 m, rồi đào lên thành vòm.
 3. Làm mượt trần để tránh nước nhỏ giọt.
-4. Khoan một lỗ thông gió bằng gậy trượt tuyết.
+4. Chọc một lỗ thông gió bằng gậy trượt tuyết.
 5. Dựng một băng ghế cao 30 cm so với nền.
 
 ## Lưu ý an toàn
@@ -53,11 +53,11 @@ nhiệt với mặt đất, chắn gió, đẩy mưa ra, giữ nhiệt.
 - Không bao giờ nằm thẳng trên mặt đất — dẫn nhiệt lấy mất nhiệt nhanh hơn
   không khí 25 lần.
 - Hang tuyết cần thông gió; CO₂ tích tụ trong lúc ngủ.
-- Tránh cây chết đổ trên đầu (widowmakers).
+- Tránh cây chết treo phía trên đầu (cành có thể rơi).
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Người thử nghiệm:** —
 - **Ngày:** 2026-02-10
 

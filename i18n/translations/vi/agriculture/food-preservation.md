@@ -51,11 +51,11 @@ muối, hun khói, đóng hộp, lên men và bảo quản rau củ trong hầm.
 1. Khử trùng hũ trong nước đang sôi.
 2. Cho thực phẩm nóng vào, chừa 1 cm khoảng trống phía trên.
 3. Vặn kín; xử lý trong nước sôi đúng thời gian của công thức.
-4. Để nguội; kiểm tra nắp (nắp không được bậy hoặc lõm).
+4. Để nguội; kiểm tra nắp (nắp không được lún khi ấn).
 
-### Đóng hộn áp suất (thực phẩm ít axit)
+### Đóng hộp áp suất (thực phẩm ít axit)
 
-1. Dùng nồi đóng hộn áp suất ở 10 PSI (115°C) cho thực phẩm ít axit (thịt, đậu).
+1. Dùng nồi đóng hộp áp suất ở 10 PSI (115°C) cho thực phẩm ít axit (thịt, đậu).
 2. Đóng hộp bằng nước sôi **không** diệt được bào tử ngộ độc botulinum.
 
 ### Lên men
@@ -67,20 +67,20 @@ muối, hun khói, đóng hộp, lên men và bảo quản rau củ trong hầm.
 
 ### Bảo quản rau củ trong hầm
 
-1. Lý tưởng: 0–4°C, độ ẩm 90–95%, khuất.
+1. Lý tưởng: 0–4°C, độ ẩm 90–95%, tối.
 2. Cất rau củ trong cát hoặc rơm.
 3. Thông gió để tránh tích tụ ethylene.
 
 ## Lưu ý an toàn
 
-- **Nguy hiểm mức đỏ:** Ngộ độc botulinum do đóng hộn sai cách thực phẩm ít
+- **Nguy hiểm mức đỏ:** Ngộ độc botulinum do đóng hộp sai cách thực phẩm ít
   axit thường gây tử vong.
 - Vứt bỏ bất kỳ hũ nào có nắp phồng, có mùi lạ hoặc bị đục.
 - Đun sôi mọi thực phẩm ít axit đóng hộp tại nhà trong 10 phút trước khi ăn.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-03-18
 
 ## Nguồn

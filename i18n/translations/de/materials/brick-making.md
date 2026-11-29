@@ -67,7 +67,7 @@ construction — houses, kilns, furnaces, chimneys.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-03
 
 ## Sources

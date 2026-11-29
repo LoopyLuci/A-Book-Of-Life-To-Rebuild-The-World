@@ -21,6 +21,7 @@ sources:
 - title: FAO Small-Scale Milling
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-04-12'
 links:
 - pnk:01HZX0K8J9Q7R3VY6T2M4B8N25/agriculture/grain-cultivation

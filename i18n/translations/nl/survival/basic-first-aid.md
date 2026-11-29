@@ -48,7 +48,7 @@ Definitieve zorg staat in [Gezondheid](../../../../domains/health/README.md).
 ### Fracturen spalken
 
 1. Immobiliseer de gewrichten boven en onder de fractuur.
-2. Demp de spalk.
+2. Polster de spalk.
 3. Controleer de perifere pols vóór en na.
 
 ### Brandwondzorg
@@ -75,7 +75,7 @@ Definitieve zorg staat in [Gezondheid](../../../../domains/health/README.md).
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-02-20
 
 ## Bronnen

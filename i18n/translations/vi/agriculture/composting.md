@@ -19,7 +19,7 @@ nâu"), nitrogen ("vật liệu xanh"), nước và không khí.
 
 - Vật liệu nâu: lá khô, rơm, bìa carton
 - Vật liệu xanh: rác bếp, cỏ vừa cắt, phân chuồng
-- Chĩa ba (cày rơm)
+- Chĩa ba
 - Nước
 
 ## Quy trình
@@ -28,17 +28,17 @@ nâu"), nitrogen ("vật liệu xanh"), nước và không khí.
 
 1. Dựng một đống 1 m³.
 2. Xếp 3 phần vật liệu nâu với 1 phần vật liệu xanh.
-3. Thêm nước cho tới khi đống ủ có độ ẩm như miếng bọt biết vắt.
+3. Thêm nước cho tới khi đống ủ có độ ẩm như miếng bọt biển vắt.
 4. Đảo mỗi 3 ngày để ủ nóng (đạt 55–65°C).
-5. Hoàn thành sau 4–8 tuần khi đống ủ nguội, có mùi đất và bột nhẹ.
+5. Hoàn thành sau 4–8 tuần khi đống ủ nguội, có mùi đất và tơi xốp.
 
-### ủ tấm (không đảo)
+### Ủ tấm (không đảo)
 
 1. Rải vật liệu nâu và vật liệu xanh trực tiếp lên đất.
 2. Phủ lớp mùn lên trên.
 3. Giun và vi sinh vật làm phần việc trong 6–12 tháng.
 
-### ủ hố
+### Ủ hố
 
 1. Đào một hố sâu 30 cm.
 2. Chôn rác bếp.
@@ -56,12 +56,12 @@ nâu"), nitrogen ("vật liệu xanh"), nước và không khí.
 ## Lưu ý an toàn
 
 - Không ủ thịt, sữa hay chất thải của thú cưng trong đống ủ hở.
-- ủ nóng diệt khuẩn; ủ nguội thì không.
+- Ủ nóng diệt khuẩn; ủ nguội thì không.
 - Rửa tay sau khi xử lý.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-03-05
 
 ## Nguồn

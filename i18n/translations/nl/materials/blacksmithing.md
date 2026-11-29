@@ -8,7 +8,7 @@ is geen zelfstandige informatiebron.*
 
 ## Overzicht
 
-In de smederij wordt smeedijzer en staal gevormd door verhitten en hammen. Het
+In de smederij wordt smeedijzer en staal gevormd door verhitten en hameren. Het
 levert gereedschap, wapens, beslag en bevestigingsmiddelen.
 
 ## Vereisten
@@ -37,17 +37,17 @@ levert gereedschap, wapens, beslag en bevestigingsmiddelen.
 ### Basis-smeden
 
 1. Verhit het metaal tot helder oranjegeel (1,100 °C).
-2. Neem het uit de haard; ham er meteel op.
+2. Neem het uit de haard; hamer er meteen op.
 3. Verhit opnieuw zodra het kersenrood wordt (onder 800 °C).
-4. Vorm het door uitstrekken, opsteken, buigen of perforeren.
+4. Vorm het door uitstrekken, opstuiken, buigen of perforeren.
 
 ### Uitstrekken
 
 1. Verhit een gedeelte.
-2. Ham op de hoorn of het vlak van het aambeeld, loodrecht op de lengterichting.
+2. Hamer op de hoorn of het vlak van het aambeeld, loodrecht op de lengterichting.
 3. Draai 90° tussen de slagen om het vierkant te houden.
 
-### Opsteken
+### Opstuiken
 
 1. Verhit het uiteinde.
 2. Sla neer op het aambeeld; de dikte neemt toe en de lengte neemt af.
@@ -56,7 +56,7 @@ levert gereedschap, wapens, beslag en bevestigingsmiddelen.
 
 1. Verhit beide stukken tot witgeel (1,300 °C).
 2. Strooi borax als vloeimiddel.
-3. Leg ze over elkaar; ham er snel op. De stukken smelten samen.
+3. Leg ze over elkaar; hamer er snel op. De stukken smelten samen.
 
 ### Warmtebehandeling
 
@@ -76,7 +76,7 @@ levert gereedschap, wapens, beslag en bevestigingsmiddelen.
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-03-28
 
 ## Bronnen

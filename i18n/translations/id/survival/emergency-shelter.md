@@ -9,7 +9,7 @@ ini bukan satu-satunya sumber informasi.*
 ## Ikhtisar
 
 Paparan membunuh lebih cepat daripada lapar atau haus. Sebuah shelter harus
-menangani empat ancaman: angin, hujan, dingin, dan panas yang merembes dari
+menangani empat ancaman: angin, hujan, dingin, dan hilangnya panas ke
 tanah. Urutan prioritasnya: isolasi dari tanah, halangi angin, alirkan air
 hujan, pertahankan panas.
 
@@ -29,13 +29,13 @@ hujan, pertahankan panas.
 ### Lean-To
 
 1. Cari ridgepole (ranting lurus 3–4 m).
-2. Pasang satu ujung dicabang pohon atau batu; topang ujung lain dengan tongkat
+2. Pasang satu ujung di cabang pohon atau batu; topang ujung lain dengan tongkat
    bercabang Y.
 3. Sandarkan ranting ke ridgepole pada sudut 45° untuk membentuk dinding.
 4. Tutupi dengan daun, lumut, atau kulit kayu. Lapisi tebal — minimal 30 cm.
 5. Bangun dinding pemantul api dari log pada jarak 1 m dari bukaan.
 
-### Grotto Sampah (Debris Hut)
+### Pondok Serasah (Debris Hut)
 
 1. Bangun rangka A dari dua tongkat bercabang dan satu ridgepole.
 2. Tumpuk daun dan ranting setebal 1 m di kedua sisi.
@@ -59,7 +59,7 @@ hujan, pertahankan panas.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Diuji oleh:** —
 - **Tanggal:** 2026-02-10
 

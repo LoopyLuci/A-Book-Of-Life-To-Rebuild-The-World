@@ -30,8 +30,8 @@ Leer 10–20 planten in uw bioregio met absolute zekerheid vóór een noodsituat
 Geef prioriteit aan:
 
 - Paardenbloem (alle delen eetbaar)
-- Ribbadblad (bladeren, zaden)
-- Riet (wortelstokken, scheuten, stuifmeel)
+- Weegbree (bladeren, zaden)
+- Lisdodde (wortelstokken, scheuten, stuifmeel)
 - Klaver (bladeren, bloemen)
 - Eikels (van tannines gewassen)
 
@@ -49,8 +49,8 @@ Geef prioriteit aan:
 
 ### Gevaarlijke families (nooit etten zonder deskundige)
 
-- Apiaceae (scheerenling, waterscheerenling) — de wortelachtige familie, dodelijk
-- Solanaceae (nachtschade, datura) — veel giftige alkaloiden
+- Apiaceae (scheerling, waterscheerling) — de schermbloemenfamilie, dodelijk
+- Solanaceae (nachtschade, doornappel) — veel giftige alkaloiden
 - Euphorbiaceae (wolfsmelk) — melksap brandt
 - Paddestoelen — tenzij 100% herkend, nooit
 
@@ -59,7 +59,7 @@ Geef prioriteit aan:
 - Kook de meeste wilde groenten tweemaal en gooi het water weg om oxalaten en
   tannines te verwijderen.
 - Week eikels 3 dagen in koud water en vervang het water tweemaal per dag.
-- Kook de wortelstokken van riet; schil de vezelige buitenste laag.
+- Kook de wortelstokken van lisdodde; schil de vezelige buitenste laag.
 
 ## Veiligheidsnotities
 
@@ -72,7 +72,7 @@ Geef prioriteit aan:
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-02-15
 
 ## Bronnen

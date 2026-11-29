@@ -15,6 +15,7 @@ sources:
   - title: Manuale di sopravvivenza US Army FM 21-76
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 2 fixes; not reviewed by a human speaker."
 links: []
 geographic_applicability: [temperate, tropical]
 language: it

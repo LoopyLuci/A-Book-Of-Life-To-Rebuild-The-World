@@ -19,6 +19,7 @@ sources:
 - title: US Army FM 21-76 Survival Manual
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-02-25'
 links: []
 geographic_applicability:

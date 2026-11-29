@@ -1,4 +1,4 @@
-# Pin kiềm
+# Kiến thức cơ bản về pin
 
 > **Domain:** energy | **Difficulty:** journeyman | **Safety:** red
 
@@ -29,7 +29,7 @@ hơn.
 
 ### Bình chì-acid (2 V mỗi bình)
 
-1. Đúc lưới chì; bôi trpaste với oxit chì (cực dương) và chì xốp (cực âm).
+1. Đúc lưới chì; trát hồ oxit chì (cực dương) và chì xốp (cực âm).
 2. Xếp các bản luân phiên kèm màng ngăn.
 3. Hàn dây nối vào các cực.
 4. Rót axit sunfuric 30% vào.
@@ -70,7 +70,7 @@ hơn.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-05-01
 
 ## Nguồn

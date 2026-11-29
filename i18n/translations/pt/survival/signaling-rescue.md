@@ -64,7 +64,7 @@ Lay out in a clearing, using contrast (dark logs on snow, light rocks on grass):
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-22
 
 ## Sources

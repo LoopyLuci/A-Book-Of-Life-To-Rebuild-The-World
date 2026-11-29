@@ -69,7 +69,7 @@ power engines, generators, and stoves.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-18
 
 ## Sources

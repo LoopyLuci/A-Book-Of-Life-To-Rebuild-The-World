@@ -62,7 +62,7 @@ ingredienti: carbonio ("bruni"), azoto ("verdi"), acqua e aria.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-03-05
 
 ## Fonti

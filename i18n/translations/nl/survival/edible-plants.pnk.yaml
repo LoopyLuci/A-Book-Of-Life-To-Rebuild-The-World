@@ -17,6 +17,7 @@ sources:
     license: public-domain
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 6 fixes; not reviewed by a human speaker."
   date: "2026-02-15"
 links:
   - pnk:01HZX0K8J9Q7R3VY6T2M4B8N1R/materials/charcoal-production

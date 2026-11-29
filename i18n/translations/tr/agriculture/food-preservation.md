@@ -30,7 +30,7 @@ fermantasyon ve kök depo.
 1. Gıdayı 3-6 mm kalınlığında dilimleyin.
 2. Tam güneşte, tel ile örtülü bir rafa dizin.
 3. Her gün çevirin; deri gibi olana kadar 2-5 gün kurutun.
-4. Kullanmadan önce suda yeniden suyunu çekin.
+4. Kullanmadan önce suda bekleterek yeniden su emdirin.
 
 ### Tuzlama
 
@@ -83,7 +83,7 @@ fermantasyon ve kök depo.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-03-18
 
 ## Kaynaklar

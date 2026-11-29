@@ -79,7 +79,7 @@ canning, fermenting, and root cellaring.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-18
 
 ## Sources

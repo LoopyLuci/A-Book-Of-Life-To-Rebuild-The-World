@@ -40,12 +40,12 @@ warmte vasthouden.
 1. Bouw een A-constructie met twee gevorkte takken en een dakbalk.
 2. Stapel bladeren en takken tot 1 m dik aan beide kanten.
 3. Vul de binnenkant met droge bladeren voor isolatie.
-4. Kruip er vooraan in; stop de ingang met een bundel bladeren.
+4. Kruip er met de voeten vooraan in; stop de ingang met een bundel bladeren.
 
 ### Sneeuwtunnel (winter)
 
 1. Zoek een drift van minstens 2 m diep.
-2. Graaf een gang van 1 m en graag dan omhoog naar een koepel.
+2. Graaf een gang van 1 m en graaf dan omhoog naar een koepel.
 3. Maak het plafond glad om druppelen te voorkomen.
 4. Maak een ventilatiegat met een skistok.
 5. Bouw een slaapplatform 30 cm boven de vloer.
@@ -54,11 +54,11 @@ warmte vasthouden.
 
 - Slaap nooit recht op de grond — geleiding onttrekt 25x sneller warmte dan lucht.
 - Sneeuwtunnels vereisen ventilatie; CO₂ bouwt zich op tijdens het slapen.
-- Vermijd dode bomen boven je hoofd (weduwen).
+- Vermijd dode bomen boven je hoofd (weduwenmakers).
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Getest door:** —
 - **Datum:** 2026-02-10
 

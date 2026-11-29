@@ -81,7 +81,7 @@ Rule: voltage drop <3% over the run.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-05-04
 
 ## Sources

@@ -28,10 +28,10 @@ pioggia, trattenere il calore.
 
 ### Capanna a un piano inclinato
 
-1. Trova una ridgepole (un ramo diritto di 3–4 m).
+1. Trova una trave di colmo (un ramo diritto di 3–4 m).
 2. Fissa un'estremità nella biforcazione di un albero o fra le rocce;
    sostieni l'altra con un bastone a Y.
-3. Appoggia i rami contro la ridgepole a 45° per formare una parete.
+3. Appoggia i rami contro la trave di colmo a 45° per formare una parete.
 4. Copri con foglie, muschio o corteccia, in uno spessore generoso — almeno
    30 cm.
 5. Costruisci un riflettore per il fuoco con dei tronchi, a 1 m
@@ -39,10 +39,10 @@ pioggia, trattenere il calore.
 
 ### Capanna di materiale di fortuna
 
-1. Costruisci una struttura ad A con due rami biforcati e una ridgepole.
+1. Costruisci una struttura ad A con due rami biforcati e una trave di colmo.
 2. Accumula foglie e rami per uno spessore di 1 m su entrambi i lati.
-3. Riempì l'interno con foglie secche per l'isolamento.
-4. Entra a piedi per primi; ostruisci l'ingresso con un fascio di foglie.
+3. Riempi l'interno con foglie secche per l'isolamento.
+4. Entra con i piedi per primi; ostruisci l'ingresso con un fascio di foglie.
 
 ### Galleria nella neve (inverno)
 
@@ -58,11 +58,11 @@ pioggia, trattenere il calore.
   25 volte più in fretta dell'aria.
 - Le gallerie nella neve richiedono ventilazione; mentre dormi la CO₂ si
   accumula.
-- Evita gli alberi morti sopra di te (widowmakers).
+- Evita gli alberi morti sopra di te (rami che cadono all'improvviso).
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Verificato da:** —
 - **Data:** 2026-02-10
 

@@ -30,7 +30,7 @@ Bir acil durumdan önce biyobölgenizdeki 10-20 bitkiyi kesinlikle tanıyın.
 Öncelik verin:
 
 - Karahindiba (her parçası yenilebilir)
-- Sığın (yapraklar, tohumlar)
+- Sığır dili (yapraklar, tohumlar)
 - Saz kamışı (rizomlar, sürgünler, polen)
 - Yonca (yapraklar, çiçekler)
 - Meşe palamutları (taninler yıkanmış)
@@ -46,13 +46,13 @@ Bir acil durumdan önce biyobölgenizdeki 10-20 bitkiyi kesinlikle tanıyın.
 5. **Dil:** dile koyun; 15 dakika bekleyin.
 6. **Çiğneyin:** küçük bir parçayı çiğneyip tükürün; 15 dakika bekleyin.
 7. **Yutun:** küçük bir parçayı yutun; 8 saat bekleyin.
-8. Tepki yoksa ¼ bardak yiyin ve bir 8 saat daha bekleyin.
+8. Tepki yoksa ¼ bardak yiyin ve 8 saat daha bekleyin.
 
 ### Tehlikeli Aileler (Uzman Değilse Asla Yemeyin)
 
-- Apiaceae (şeytan otu, su şeytan otu) - havuç familyası, ölümcül
+- Apiaceae (baldıran, su baldıranı) - havuç familyası, ölümcül
 - Solanaceae (patates otu, datura) - çok sayıda zehirli alkaloid
-- Euphorbiaceae (sütlüce) - süt özü yakar
+- Euphorbiaceae (sütleğen) - süt özü yakar
 - Mantarlar - %100 tanımlanmadıkça asla
 
 ### Hazırlık
@@ -73,7 +73,7 @@ Bir acil durumdan önce biyobölgenizdeki 10-20 bitkiyi kesinlikle tanıyın.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-02-15
 
 ## Kaynaklar

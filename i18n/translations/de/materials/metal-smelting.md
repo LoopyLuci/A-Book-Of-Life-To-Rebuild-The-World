@@ -76,7 +76,7 @@ Start with copper (1,085°C), then bronze (alloy), then iron (1,538°C).
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-25
 
 ## Sources

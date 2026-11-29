@@ -15,6 +15,7 @@ sources:
   - title: US Navy 대장장이 매뉴얼
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 6 fixes; not reviewed by a human speaker."
 links: []
 geographic_applicability: [universal]
 language: ko

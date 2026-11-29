@@ -57,7 +57,7 @@ construction. Any fibrous plant can become cordage.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-18
 
 ## Sources

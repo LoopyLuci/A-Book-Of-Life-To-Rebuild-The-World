@@ -64,7 +64,7 @@ pounding tools from stone, bone, and wood.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-25
 
 ## Sources

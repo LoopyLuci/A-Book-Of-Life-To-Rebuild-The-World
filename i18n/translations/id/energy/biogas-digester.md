@@ -14,7 +14,7 @@ pupuk.
 
 ## Prasyarat
 
-- [Pemernakan Ternak](../../../../domains/agriculture/raising-livestock.md)
+- [Peternakan](../../../../domains/agriculture/raising-livestock.md)
 - [Api & Pembakaran](../../../../domains/energy/fire-combustion.md)
 
 ## Bahan & Alat
@@ -79,7 +79,7 @@ pupuk.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-04-20
 
 ## Sumber

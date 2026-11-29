@@ -20,6 +20,7 @@ sources:
 - title: FAO Leather Processing Manual
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-04-14'
 links: []
 geographic_applicability:

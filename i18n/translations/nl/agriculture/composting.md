@@ -62,7 +62,7 @@ Compost zet afval om in vruchtbaarheid. Het vraagt vier ingrediënten: koolstof
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-03-05
 
 ## Bronnen

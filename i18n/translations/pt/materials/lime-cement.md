@@ -73,7 +73,7 @@ limestone (CaCO₃) burned to quicklime (CaO). Cement adds silica and alumina.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-06
 
 ## Sources

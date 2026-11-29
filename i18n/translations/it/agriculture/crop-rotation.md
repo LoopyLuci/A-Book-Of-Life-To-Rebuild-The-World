@@ -9,7 +9,7 @@ non è un'unica fonte di informazione.*
 ## Panoramica
 
 La rotazione interrompe i cicli dei parassiti, bilancia i nutrienti e impedisce
-l impoverimento del terreno. Regola: non piantare mai la stessa famiglia nella
+l'impoverimento del terreno. Regola: non piantare mai la stessa famiglia nella
 stessa aiuola per due anni consecutivi.
 
 ## Prerequisiti
@@ -43,7 +43,7 @@ Famiglie:
 
 - Inverno: segale, veccia, trifoglio
 - Estate: grano saraceno, vigna
-- Taglia e interra prima della fioritura per aggiungere sostanza organica.
+- Taglia e interra prima che producano semi per aggiungere sostanza organica.
 
 ### Riposo
 
@@ -58,7 +58,7 @@ Famiglie:
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-03-10
 
 ## Fonti

@@ -75,7 +75,7 @@ Natural dyes color textiles, leather, and paper. Most require a mordant
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-10
 
 ## Sources

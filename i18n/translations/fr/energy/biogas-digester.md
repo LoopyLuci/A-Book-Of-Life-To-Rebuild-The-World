@@ -76,7 +76,7 @@ Anaerobic digestion of manure, food waste, and crop residue produces biogas
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-20
 
 ## Sources

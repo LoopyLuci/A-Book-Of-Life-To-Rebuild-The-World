@@ -1,0 +1,6 @@
+file,issue,suggested_action
+domains/survival/edible-plants.md,"Safety Notes say to keep a charcoal slurry on hand 'in case of poisoning'. Charcoal is not a general antidote, and the line gives no source.",Check the source; rewrite or remove
+domains/survival/edible-plants.md,The Universal Edibility Test is presented as a last resort without saying that it can miss some toxins or cause reactions of its own.,Add the caveat
+domains/survival/emergency-shelter.md,"'Conduction steals heat 25x faster than air' has no source, and the figure may not hold in all conditions.",Source the figure or remove it
+domains/survival/basic-first-aid.md,Materials lists honey as an antimicrobial for wound care without saying that it is not sterile unless medical grade.,Add the caveat
+domains/** (all English entries),33 English entries still claim peer-reviewed. This pass did not audit them against sources.,Separate audit; English is not changed by this pass

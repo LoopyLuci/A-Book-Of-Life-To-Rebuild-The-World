@@ -34,16 +34,16 @@ hai năm liên tiếp.
 
 Các họ:
 
-- **Họ đậu:** đậu pea, đậu, cỏ ba lớu — cố định nitrogen
-- **Họ cải:** bắp cải, bông cải, cải xanh — hấp thụ dinh dưỡng nặng
+- **Họ đậu:** đậu Hà Lan, đậu, cỏ ba lá — cố định nitrogen
+- **Họ cải:** bắp cải, bông cải, cải xoăn — hấp thụ dinh dưỡng nặng
 - **Họ củ:** cà rốt, củ cải đường, hành — làm tơi đất
 - **Họ quả:** cà chua, ớt, bí — hấp thụ dinh dưỡng nặng
 
 ### Cây phủ đất
 
-- Mùa đông: lúa mạch, đậu đắng, cỏ ba lớu
-- Mùa hè: kiềm thảo, đậu đỏ
-- Cắt và cày vào đất trước khi cây ra hoa để bổ sung chất hữu cơ.
+- Mùa đông: lúa mạch đen, đậu đắng, cỏ ba lá
+- Mùa hè: kiều mạch, đậu mắt đen
+- Cắt và cày vào đất trước khi cây kết hạt để bổ sung chất hữu cơ.
 
 ### Để đất nghỉ
 
@@ -57,7 +57,7 @@ Các họ:
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-03-10
 
 ## Nguồn

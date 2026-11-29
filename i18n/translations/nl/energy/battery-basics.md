@@ -9,7 +9,7 @@ is geen zelfstandige informatiebron.*
 ## Overzicht
 
 Batterijen slaan elektrische energie op in chemische vorm. Loodzuur is de
-meest herbruikbare scheikunde; lithium-ion is dichter maar moeilijker vanaf nul
+makkelijkste zelf te bouwen scheikunde; lithium-ion is dichter maar moeilijker vanaf nul
 te maken.
 
 ## Vereisten
@@ -21,7 +21,7 @@ te maken.
 
 - Loodplaten (rooster + actieve massa)
 - Zwavelzuur (30% H₂SO₄)
-- Behuizing (kunststof of hard rubber)
+- Behuizing (kunststof of hardrubber)
 - Scheiders (poreus rubber, glasvlies)
 - Aansluitpolen
 
@@ -70,7 +70,7 @@ te maken.
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-05-01
 
 ## Bronnen

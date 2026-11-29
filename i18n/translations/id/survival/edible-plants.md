@@ -71,7 +71,7 @@ darurat terjadi. Prioritaskan:
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-02-15
 
 ## Sumber

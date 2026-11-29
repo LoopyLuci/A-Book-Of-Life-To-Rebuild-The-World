@@ -21,6 +21,7 @@ sources:
 - title: US Navy Blacksmithing Manual
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-03-28'
 links: []
 geographic_applicability:

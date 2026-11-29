@@ -10,7 +10,7 @@ tek başına kaynağı değildir.*
 
 Gübre, gıda atığı ve bitki kalıntılarının anaerobik sindirimi biyogaz
 (60% CH₄, 40% CO₂) ve gübre olarak kullanılacak besin maddesince zengin bir
-atık sıvısı üretir.
+çürütme artığı üretir.
 
 ## Ön Koşullar
 
@@ -20,7 +20,7 @@ atık sıvısı üretir.
 ## Malzemeler ve Aletler
 
 - Digester (sabit kubbe, yüzen tambur ya da tübül)
-- Besin: gübre, gıda atıkları
+- Hammadde: gübre, gıda atıkları
 - Su
 - Gaz deposu (torba ya da tambur)
 - Soba ya da jeneratör
@@ -32,7 +32,7 @@ atık sıvısı üretir.
 1. Çapı 2-3 m, derinliği 2 m olan bir çukur kazın.
 2. Üzerine gaz çıkışı olan tuğla ya da beton bir kubbe inşa edin.
 3. Çamur için alta bir giriş borusu koyun.
-4. Atık suyu çıkış borusunu ⅔ yüksekliğinde bırakın.
+4. Çürütme artığı çıkış borusunu ⅔ yüksekliğinde bırakın.
 5. Hacim: inek başına günde 1 m³.
 
 ### Yüzen Tambur
@@ -73,11 +73,11 @@ atık sıvısı üretir.
   açabilir. Asla digester çukuruna girmeyin — H₂S ve CO₂ oksijeni yer değiştirir.
 - Alevleri gaz sızıntılarından uzak tutun.
 - Kapalı gaz ekipmanını havalandırın.
-- Atık su aşındırıcıdır; eldiven giyin.
+- Çürütme artığı aşındırıcıdır; eldiven giyin.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-04-20
 
 ## Kaynaklar

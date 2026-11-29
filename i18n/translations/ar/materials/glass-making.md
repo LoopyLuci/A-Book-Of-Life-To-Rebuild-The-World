@@ -67,7 +67,7 @@ It is essential for windows, lenses, containers, and labware.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-01
 
 ## Sources

@@ -58,7 +58,7 @@ produces soap and glycerin.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-28
 
 ## Sources
