@@ -19,10 +19,10 @@ bền vững — nhà, lò nung, lò luyện, ống khói.
 ## Vật liệu & Dụng cụ
 
 - Đất sét (thử: cuộn được thành con rắn trơn không nứt)
-- Cát (vật liệu pha loãng)
+- Cát (chất gầy)
 - Nước
 - Khuôn gỗ
-- Lò nung hoặc "clamp" (đống gạch xếp lỗi thông gió)
+- Lò nung hoặc "clamp" (đống gạch xếp có lối thông gió)
 
 ## Quy trình
 
@@ -31,7 +31,7 @@ bền vững — nhà, lò nung, lò luyện, ống khói.
 1. Đào đất sét; loại bỏ đá và rễ.
 2. Thêm cát (10–20% theo thể tích) để giảm co ngót.
 3. Thêm nước; nhào đến độ dẻo.
-4. Để yên 24 giờ (ủ chua giúp dễ làm hơn).
+4. Để yên 24 giờ (ủ đất giúp dễ làm hơn).
 
 ### Đúc khuôn
 
@@ -55,7 +55,7 @@ bền vững — nhà, lò nung, lò luyện, ống khói.
 
 ### Kiểm thử
 
-- Gạch nung đúng kêu "anh" khi gõ.
+- Gạch nung đúng sẽ kêu thanh khi gõ.
 - Gạch nung thiếu có màu xỉn và bong vụn.
 - Gạch nung quá nhiệt có mặt kính và hoá kết (tốt cho lò nung).
 
@@ -69,7 +69,7 @@ bền vững — nhà, lò nung, lò luyện, ống khói.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-04-03
 
 ## Nguồn

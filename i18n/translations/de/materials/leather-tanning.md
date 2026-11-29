@@ -70,7 +70,7 @@ brain, alum, and chrome. Vegetable is the safest and most traditional.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-14
 
 ## Sources

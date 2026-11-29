@@ -22,7 +22,7 @@ realizzare da zero.
 - Piastre di piombo (griglia + materiale attivo)
 - Acido solforico (30% H₂SO₄)
 - Contenitore (plastica o gomma dura)
-- Separatori (gomma porosa, stuoio di vetro)
+- Separatori (gomma porosa, stuoia di vetro)
 - Terminali
 
 ## Procedura
@@ -33,7 +33,7 @@ realizzare da zero.
    piombo spugnoso (negativo).
 2. Impila le piastre alternandole con i separatori.
 3. Salda le linguette ai terminali.
-4. Riempì con acido solforico al 30%.
+4. Riempi con acido solforico al 30%.
 5. **Carica di formazione:** carica lenta per 24 ore per convertire le
    paste.
 
@@ -73,7 +73,7 @@ realizzare da zero.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-05-01
 
 ## Fonti

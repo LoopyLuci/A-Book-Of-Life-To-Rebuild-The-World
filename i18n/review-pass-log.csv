@@ -1,0 +1,333 @@
+file,language,domain,kind,fixes,open_doubts,old_status,new_status
+i18n/translations/ar/agriculture/composting.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/agriculture/crop-rotation.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/agriculture/food-preservation.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/agriculture/grain-cultivation.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/agriculture/seed-saving.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/agriculture/soil-testing.md,ar,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/battery-basics.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/biogas-digester.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/electrical-wiring.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/fire-combustion.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/micro-hydro.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/solar-thermal.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/wind-power.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/energy/wood-gasification.md,ar,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/knowledge/music.md,ar,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/blacksmithing.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/brick-making.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/glass-making.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/leather-tanning.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/lime-cement.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/metal-smelting.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/materials/mills.md,ar,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/society/games.md,ar,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/basic-first-aid.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/edible-plants.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/emergency-shelter.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/finding-water.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/rope-cordage.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/signaling-rescue.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/simple-tools.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ar/survival/soap-making.md,ar,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/composting.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/crop-rotation.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/food-preservation.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/grain-cultivation.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/seed-saving.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/agriculture/soil-testing.md,de,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/battery-basics.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/biogas-digester.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/electrical-wiring.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/fire-combustion.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/micro-hydro.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/solar-thermal.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/wind-power.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/energy/wood-gasification.md,de,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/knowledge/music.md,de,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/blacksmithing.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/brick-making.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/glass-making.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/leather-tanning.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/lime-cement.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/metal-smelting.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/mills.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/natural-dyes.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/materials/paper-making.md,de,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/society/games.md,de,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/basic-first-aid.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/edible-plants.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/emergency-shelter.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/finding-water.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/rope-cordage.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/signaling-rescue.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/simple-tools.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/de/survival/soap-making.md,de,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/composting.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/crop-rotation.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/food-preservation.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/grain-cultivation.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/seed-saving.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/agriculture/soil-testing.md,es,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/battery-basics.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/biogas-digester.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/electrical-wiring.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/fire-combustion.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/micro-hydro.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/solar-thermal.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/wind-power.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/energy/wood-gasification.md,es,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/knowledge/music.md,es,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/blacksmithing.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/brick-making.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/glass-making.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/leather-tanning.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/lime-cement.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/metal-smelting.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/mills.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/natural-dyes.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/materials/paper-making.md,es,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/society/games.md,es,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/basic-first-aid.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/edible-plants.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/emergency-shelter.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/finding-water.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/rope-cordage.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/signaling-rescue.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/simple-tools.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/es/survival/soap-making.md,es,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/composting.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/crop-rotation.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/food-preservation.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/grain-cultivation.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/seed-saving.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/agriculture/soil-testing.md,fr,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/battery-basics.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/biogas-digester.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/electrical-wiring.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/fire-combustion.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/micro-hydro.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/solar-thermal.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/wind-power.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/energy/wood-gasification.md,fr,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/knowledge/music.md,fr,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/blacksmithing.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/brick-making.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/glass-making.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/leather-tanning.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/lime-cement.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/metal-smelting.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/mills.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/natural-dyes.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/materials/paper-making.md,fr,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/society/games.md,fr,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/basic-first-aid.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/edible-plants.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/emergency-shelter.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/finding-water.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/rope-cordage.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/signaling-rescue.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/simple-tools.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/fr/survival/soap-making.md,fr,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/composting.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/crop-rotation.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/food-preservation.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/grain-cultivation.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/seed-saving.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/agriculture/soil-testing.md,hi,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/battery-basics.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/biogas-digester.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/electrical-wiring.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/fire-combustion.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/micro-hydro.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/solar-thermal.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/wind-power.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/energy/wood-gasification.md,hi,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/knowledge/music.md,hi,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/blacksmithing.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/brick-making.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/glass-making.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/leather-tanning.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/lime-cement.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/metal-smelting.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/materials/mills.md,hi,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/society/games.md,hi,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/basic-first-aid.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/edible-plants.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/emergency-shelter.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/finding-water.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/rope-cordage.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/signaling-rescue.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/simple-tools.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/hi/survival/soap-making.md,hi,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/id/agriculture/composting.md,id,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/id/agriculture/crop-rotation.md,id,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/id/agriculture/food-preservation.md,id,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/id/energy/battery-basics.md,id,energy,reviewed,1,,peer-reviewed,draft
+i18n/translations/id/energy/biogas-digester.md,id,energy,reviewed,1,Link label 'Peternakan' should match the Indonesian title of the raising-livestock entry; check it.,peer-reviewed,draft
+i18n/translations/id/materials/blacksmithing.md,id,materials,reviewed,4,'Baskom quench' keeps the English word 'quench'; kept.,peer-reviewed,draft
+i18n/translations/id/materials/brick-making.md,id,materials,reviewed,1,,peer-reviewed,draft
+i18n/translations/id/survival/basic-first-aid.md,id,survival,reviewed,4,,peer-reviewed,draft
+i18n/translations/id/survival/edible-plants.md,id,survival,reviewed,0,'Bubuyuh' for cattail is unverified; check the standard Indonesian name.,peer-reviewed,draft
+i18n/translations/id/survival/emergency-shelter.md,id,survival,reviewed,3,Title 'Shelter Darurat' is kept as a loanword; 'Tempat Berlindung Darurat' is the Indonesian form. 'ridgepole' is left in English.,peer-reviewed,draft
+i18n/translations/it/agriculture/composting.md,it,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/it/agriculture/crop-rotation.md,it,agriculture,reviewed,2,,peer-reviewed,draft
+i18n/translations/it/agriculture/food-preservation.md,it,agriculture,reviewed,2,,peer-reviewed,draft
+i18n/translations/it/energy/battery-basics.md,it,energy,reviewed,2,,peer-reviewed,draft
+i18n/translations/it/energy/biogas-digester.md,it,energy,reviewed,0,,peer-reviewed,draft
+i18n/translations/it/materials/blacksmithing.md,it,materials,reviewed,3,,peer-reviewed,draft
+i18n/translations/it/materials/brick-making.md,it,materials,reviewed,4,,peer-reviewed,draft
+i18n/translations/it/survival/basic-first-aid.md,it,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/it/survival/edible-plants.md,it,survival,reviewed,2,,peer-reviewed,draft
+i18n/translations/it/survival/emergency-shelter.md,it,survival,reviewed,4,,peer-reviewed,draft
+i18n/translations/ja/agriculture/composting.md,ja,agriculture,reviewed,1,,peer-reviewed,draft
+i18n/translations/ja/agriculture/crop-rotation.md,ja,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/ja/agriculture/food-preservation.md,ja,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/ja/agriculture/grain-cultivation.md,ja,agriculture,reviewed,1,,peer-reviewed,draft
+i18n/translations/ja/energy/battery-basics.md,ja,energy,reviewed,1,"File has no blank line between the heading and the blockquote; renders fine, left as is.",peer-reviewed,draft
+i18n/translations/ja/energy/biogas-digester.md,ja,energy,reviewed,0,"Status label reads 査読済み, not the English enum; set to draft in the status pass. No blank line after the heading; left as is.",peer-reviewed,draft
+i18n/translations/ja/energy/electrical-wiring.md,ja,energy,reviewed,0,"Status label reads 査読済み, not the English enum; set to draft in the status pass.",peer-reviewed,draft
+i18n/translations/ja/materials/blacksmithing.md,ja,materials,reviewed,1,,peer-reviewed,draft
+i18n/translations/ja/materials/brick-making.md,ja,materials,reviewed,2,,peer-reviewed,draft
+i18n/translations/ja/materials/charcoal-production.md,ja,materials,reviewed,0,Verification is field-tested with a location. Check review-status-changes.csv before setting it to draft; it may have been demoted or not.,field-tested,draft
+i18n/translations/ja/survival/basic-first-aid.md,ja,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/ja/survival/edible-plants.md,ja,survival,reviewed,1,,peer-reviewed,draft
+i18n/translations/ja/survival/emergency-shelter.md,ja,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/ja/survival/finding-water.md,ja,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/ko/agriculture/composting.md,ko,agriculture,reviewed,1,,peer-reviewed,draft
+i18n/translations/ko/agriculture/crop-rotation.md,ko,agriculture,reviewed,3,,peer-reviewed,draft
+i18n/translations/ko/agriculture/food-preservation.md,ko,agriculture,reviewed,3,,peer-reviewed,draft
+i18n/translations/ko/energy/battery-basics.md,ko,energy,reviewed,2,,peer-reviewed,draft
+i18n/translations/ko/energy/biogas-digester.md,ko,energy,reviewed,1,,peer-reviewed,draft
+i18n/translations/ko/materials/blacksmithing.md,ko,materials,reviewed,6,,peer-reviewed,draft
+i18n/translations/ko/materials/brick-making.md,ko,materials,reviewed,5,Link label '불 피우기' should match the Korean title of the making-fire entry; check it.,peer-reviewed,draft
+i18n/translations/ko/survival/basic-first-aid.md,ko,survival,reviewed,1,,peer-reviewed,draft
+i18n/translations/ko/survival/edible-plants.md,ko,survival,reviewed,8,"Korean plant names (독미나리, 독당근, 흰독말풀, 질경이, 부들) should be checked against a Korean botanical source.",peer-reviewed,draft
+i18n/translations/nl/agriculture/composting.md,nl,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/nl/agriculture/crop-rotation.md,nl,agriculture,reviewed,0,,peer-reviewed,draft
+i18n/translations/nl/agriculture/food-preservation.md,nl,agriculture,reviewed,4,,peer-reviewed,draft
+i18n/translations/nl/energy/battery-basics.md,nl,energy,reviewed,2,,peer-reviewed,draft
+i18n/translations/nl/energy/biogas-digester.md,nl,energy,reviewed,1,"'effluent' is rendered as 'digestaat' (digested slurry), not wastewater.",peer-reviewed,draft
+i18n/translations/nl/materials/blacksmithing.md,nl,materials,reviewed,6,'smelten samen' for fusing in forge welding; 'lassen' would be exact.,peer-reviewed,draft
+i18n/translations/nl/materials/brick-making.md,nl,materials,reviewed,2,,peer-reviewed,draft
+i18n/translations/nl/survival/basic-first-aid.md,nl,survival,reviewed,1,,peer-reviewed,draft
+i18n/translations/nl/survival/edible-plants.md,nl,survival,reviewed,6,,peer-reviewed,draft
+i18n/translations/nl/survival/emergency-shelter.md,nl,survival,reviewed,3,,peer-reviewed,draft
+i18n/translations/pt/agriculture/composting.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/agriculture/crop-rotation.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/agriculture/food-preservation.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/agriculture/grain-cultivation.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/agriculture/seed-saving.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/agriculture/soil-testing.md,pt,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/battery-basics.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/biogas-digester.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/electrical-wiring.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/fire-combustion.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/micro-hydro.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/solar-thermal.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/wind-power.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/energy/wood-gasification.md,pt,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/knowledge/music.md,pt,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/blacksmithing.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/brick-making.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/glass-making.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/leather-tanning.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/lime-cement.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/metal-smelting.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/mills.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/natural-dyes.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/materials/paper-making.md,pt,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/society/games.md,pt,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/basic-first-aid.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/edible-plants.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/emergency-shelter.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/finding-water.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/rope-cordage.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/signaling-rescue.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/simple-tools.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/pt/survival/soap-making.md,pt,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/ru/agriculture/composting.md,ru,agriculture,reviewed,1,Trench heading 'Компостирование в яме' reads as a pit; 'в траншее' would match the step text. Kept as is.,peer-reviewed,draft
+i18n/translations/ru/agriculture/crop-rotation.md,ru,agriculture,reviewed,2,"'Плодовые' for tomato, pepper, squash may read as fruit trees; 'плодовые овощи' is clearer. 'Осенью' for the winter cover-crop line is a sense shift; kept.",peer-reviewed,draft
+i18n/translations/ru/agriculture/food-preservation.md,ru,agriculture,reviewed,5,'Опасность красного уровня' is a literal rendering of 'Red hazard'; check against the app's Russian safety-level wording.,peer-reviewed,draft
+i18n/translations/ru/agriculture/grain-cultivation.md,ru,agriculture,reviewed,3,,peer-reviewed,draft
+i18n/translations/ru/energy/battery-basics.md,ru,energy,reviewed,1,,peer-reviewed,draft
+i18n/translations/ru/energy/biogas-digester.md,ru,energy,reviewed,5,'Опасность красного уровня' is a literal rendering of 'Red hazard'; check against the app's Russian safety-level wording.,peer-reviewed,draft
+i18n/translations/ru/energy/electrical-wiring.md,ru,energy,reviewed,2,'винтовой зажим' for wire nut is loose; a twist-on connector would be exact. The 'Сечение' label for AWG gauge numbers was kept.,peer-reviewed,draft
+i18n/translations/ru/materials/blacksmithing.md,ru,materials,reviewed,2,'Опасность красного уровня' is a literal rendering of 'Red hazard'; check against the app's Russian safety-level wording.,peer-reviewed,draft
+i18n/translations/ru/materials/brick-making.md,ru,materials,reviewed,1,'горнов' (forges) for 'kilns' in the overview; 'обжиговых печей' would be exact.,peer-reviewed,draft
+i18n/translations/ru/materials/charcoal-production.md,ru,materials,reviewed,2,Field-tested with a location. Check review-status-changes.csv before setting it to draft.,field-tested,draft
+i18n/translations/ru/survival/basic-first-aid.md,ru,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/ru/survival/edible-plants.md,ru,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/ru/survival/emergency-shelter.md,ru,survival,reviewed,2,'Y-образной палкой' is a plain rendering of 'Y-stick'; the Russian term may differ.,peer-reviewed,draft
+i18n/translations/ru/survival/finding-water.md,ru,survival,reviewed,0,,peer-reviewed,draft
+i18n/translations/sw/agriculture/composting.md,sw,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/agriculture/crop-rotation.md,sw,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/agriculture/food-preservation.md,sw,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/agriculture/grain-cultivation.md,sw,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/agriculture/seed-saving.md,sw,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/energy/battery-basics.md,sw,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/energy/biogas-digester.md,sw,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/energy/electrical-wiring.md,sw,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/energy/fire-combustion.md,sw,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/energy/micro-hydro.md,sw,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/knowledge/music.md,sw,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/materials/blacksmithing.md,sw,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/materials/brick-making.md,sw,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/materials/glass-making.md,sw,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/materials/leather-tanning.md,sw,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/survival/basic-first-aid.md,sw,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/survival/edible-plants.md,sw,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/survival/emergency-shelter.md,sw,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/survival/finding-water.md,sw,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/sw/survival/rope-cordage.md,sw,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/tr/agriculture/composting.md,tr,agriculture,reviewed,3,,peer-reviewed,draft
+i18n/translations/tr/agriculture/crop-rotation.md,tr,agriculture,reviewed,4,"'Meyve' as the family name for tomato, pepper, squash is ambiguous (reads as fruit trees). 'Brassica' is left in Latin. Em dashes in the family list became hyphens; style only, not changed.",peer-reviewed,draft
+i18n/translations/tr/agriculture/food-preservation.md,tr,agriculture,reviewed,1,,peer-reviewed,draft
+i18n/translations/tr/energy/battery-basics.md,tr,energy,reviewed,1,'Kurulabilirliği' in the overview (rebuildability) reads awkwardly; kept.,peer-reviewed,draft
+i18n/translations/tr/energy/biogas-digester.md,tr,energy,reviewed,4,Link label 'Hayvancılık Yapmak' should match the Turkish title of the raising-livestock entry; check it.,peer-reviewed,draft
+i18n/translations/tr/materials/blacksmithing.md,tr,materials,reviewed,2,,peer-reviewed,draft
+i18n/translations/tr/materials/brick-making.md,tr,materials,reviewed,3,,peer-reviewed,draft
+i18n/translations/tr/survival/basic-first-aid.md,tr,survival,reviewed,3,,peer-reviewed,draft
+i18n/translations/tr/survival/edible-plants.md,tr,survival,reviewed,4,"'Solanaceae (patates otu, datura)' common names are not verified; check Turkish botanical names.",peer-reviewed,draft
+i18n/translations/tr/survival/emergency-shelter.md,tr,survival,reviewed,6,,peer-reviewed,draft
+i18n/translations/vi/agriculture/composting.md,vi,agriculture,reviewed,6,'diệt khuẩn' (kills bacteria) for 'kills pathogens' is narrower; kept.,peer-reviewed,draft
+i18n/translations/vi/agriculture/crop-rotation.md,vi,agriculture,reviewed,6,'đậu đắng' for vetch is uncertain; check the standard Vietnamese name for vetch.,peer-reviewed,draft
+i18n/translations/vi/agriculture/food-preservation.md,vi,agriculture,reviewed,4,,peer-reviewed,draft
+i18n/translations/vi/energy/battery-basics.md,vi,energy,reviewed,2,'tấm thuỷ tinh' for glass mat is loose; 'lớp sợi thuỷ tinh' would be closer.,peer-reviewed,draft
+i18n/translations/vi/energy/biogas-digester.md,vi,energy,reviewed,8,"Digestate is rendered as 'dịch sau phân giải', not wastewater.",peer-reviewed,draft
+i18n/translations/vi/materials/blacksmithing.md,vi,materials,reviewed,2,,peer-reviewed,draft
+i18n/translations/vi/materials/brick-making.md,vi,materials,reviewed,4,,peer-reviewed,draft
+i18n/translations/vi/survival/basic-first-aid.md,vi,survival,reviewed,1,,peer-reviewed,draft
+i18n/translations/vi/survival/edible-plants.md,vi,survival,reviewed,8,"Vietnamese plant names (cattail 'cỏ nến', plantain 'mã đề', hemlock 'độc cần') are unverified; a Vietnamese botanist should check them.",peer-reviewed,draft
+i18n/translations/vi/survival/emergency-shelter.md,vi,survival,reviewed,6,,peer-reviewed,draft
+i18n/translations/zh/agriculture/composting.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/agriculture/crop-rotation.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/agriculture/food-preservation.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/agriculture/grain-cultivation.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/agriculture/seed-saving.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/agriculture/soil-testing.md,zh,agriculture,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/battery-basics.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/biogas-digester.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/electrical-wiring.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/fire-combustion.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/micro-hydro.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/solar-thermal.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/wind-power.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/energy/wood-gasification.md,zh,energy,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/knowledge/music.md,zh,knowledge,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/blacksmithing.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/brick-making.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/glass-making.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/leather-tanning.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/lime-cement.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/metal-smelting.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/materials/mills.md,zh,materials,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/society/games.md,zh,society,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/basic-first-aid.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/edible-plants.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/emergency-shelter.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/finding-water.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/rope-cordage.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/signaling-rescue.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/simple-tools.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft
+i18n/translations/zh/survival/soap-making.md,zh,survival,english-copy,0,"Untranslated: copies the English entry. Needs translation, or a decision to remove it.",peer-reviewed,draft

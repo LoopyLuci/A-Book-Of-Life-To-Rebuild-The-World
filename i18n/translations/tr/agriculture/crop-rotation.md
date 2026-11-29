@@ -42,13 +42,13 @@ Aileler:
 ### Örtü Bitkileri
 
 - Kış: çavdar, fiğ, yonca
-- Yaz: karabağ, siyah gram
-- Organik madde eklemek için tohumlanmadan önce biçin ve toprağa karıştırın.
+- Yaz: karabuğday, börülce
+- Organik madde eklemek için tohum oluşmadan önce biçin ve toprağa karıştırın.
 
 ### Nöbetleşe Boş Bırakma
 
-- Her 4 yılda bir bir yatağı dinlendirin.
-- Baklagil örtüsü bitkisi ekin ve olgunlaşmasını bekleyin.
+- Her 4 yılda bir yatağı dinlendirin.
+- Baklagil örtü bitkisi ekin ve olgunlaşmasını bekleyin.
 
 ## Güvenlik Notları
 
@@ -57,7 +57,7 @@ Aileler:
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-03-10
 
 ## Kaynaklar

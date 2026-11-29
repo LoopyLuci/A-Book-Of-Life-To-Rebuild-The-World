@@ -62,7 +62,7 @@ karbon ("bahan cokelat"), nitrogen ("bahan hijau"), air, dan udara.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-03-05
 
 ## Sumber

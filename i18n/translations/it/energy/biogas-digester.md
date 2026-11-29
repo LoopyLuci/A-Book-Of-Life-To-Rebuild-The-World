@@ -80,7 +80,7 @@ come fertilizzante.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-04-20
 
 ## Fonti

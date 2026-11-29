@@ -20,6 +20,7 @@ sources:
 - title: Solar Cookers International
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-04-28'
 links: []
 geographic_applicability:

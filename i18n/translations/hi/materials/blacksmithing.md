@@ -75,7 +75,7 @@ produces tools, weapons, hardware, and fasteners.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-28
 
 ## Sources

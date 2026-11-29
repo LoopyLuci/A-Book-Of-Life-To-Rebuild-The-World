@@ -16,6 +16,7 @@ sources:
     license: public-domain
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 0 fixes; not reviewed by a human speaker."
 links: []
 geographic_applicability: [universal]
 language: ja

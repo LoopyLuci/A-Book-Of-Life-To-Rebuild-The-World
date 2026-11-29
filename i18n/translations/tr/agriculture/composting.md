@@ -19,7 +19,7 @@ Kompost, atığı berekete dönüştürür. Dört bileşene ihtiyaç duyar: karb
 
 - Kahveriller: kuru yapraklar, saman, karton
 - Yeşiller: mutfak atıkları, biçilmiş çim, gübre
-- Yaban
+- Bahçe çatalı
 - Su
 
 ## Uygulama
@@ -27,12 +27,12 @@ Kompost, atığı berekete dönüştürür. Dört bileşene ihtiyaç duyar: karb
 ### Yığın Kurulumu
 
 1. 1 m³'lik bir yığın kurun.
-2. 3 kısım kahveriliye 1 kısım yeşili katmanlar hâlinde verin.
+2. Kahverillerden 3 kısım, yeşillerden 1 kısım olacak şekilde katman katman yerleştirin.
 3. Yığın sıkılmış bir sünger gibi hissedilene kadar su ekleyin.
 4. Sıcak kompost için her 3 günde bir çevirin (55-65 °C'ye ulaşır).
 5. Serin, toprak kokusunda ve kırılgan olduğunda 4-8 haftada hazırdır.
 
-### Katmanlı Kompostlama (Çevirmeye)
+### Katmanlı Kompostlama (Çevirmeden)
 
 1. Kahverilleri ve yeşilleri doğrudan toprağın üzerine serin.
 2. Malçla örtün.
@@ -61,7 +61,7 @@ Kompost, atığı berekete dönüştürür. Dört bileşene ihtiyaç duyar: karb
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-03-05
 
 ## Kaynaklar

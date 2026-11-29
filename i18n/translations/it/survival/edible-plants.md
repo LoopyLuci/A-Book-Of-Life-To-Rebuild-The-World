@@ -31,7 +31,7 @@ Prima di un'emergenza impara 10–20 piante della tua regione biogeografica con
 certezza assoluta. In ordine di priorità:
 
 - Tarassaco (tutte le parti sono commestibili)
-- Plantain (foglie, semi)
+- Piantaggine (foglie, semi)
 - Typha (rizomi, germogli, polline)
 - Trifoglio (foglie, fiori)
 - Ghiande (private dei tannini mediante lisciviazione)
@@ -69,14 +69,14 @@ certezza assoluta. In ordine di priorità:
 - **Pericolo rosso:** Un errore di identificazione può essere letale in poche
   ore.
 - Non mangiare mai piante con linfa lattiginosa, con fiori a ombrella o con
-  foglie a tre lobi.
+  foglie composte da tre foglioline.
 - Non mangiare mai funghi basandosi solo su un libro o su un'app.
 - Tieni a portata di mano una sospensione di carbone vegetale in caso di
   avvelenamento (vedi [Produzione di carbone di legna](../../../../domains/materials/charcoal-production.md)).
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-02-15
 
 ## Fonti

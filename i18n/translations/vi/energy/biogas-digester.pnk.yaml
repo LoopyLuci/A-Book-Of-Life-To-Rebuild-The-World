@@ -16,6 +16,7 @@ sources:
   - title: GTZ Biogas Digest
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 8 fixes; not reviewed by a human speaker."
 links: []
 geographic_applicability: [temperate, tropical]
 language: vi

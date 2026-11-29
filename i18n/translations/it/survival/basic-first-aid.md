@@ -76,7 +76,7 @@ shock. Le cure definitive sono descritte in
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-02-20
 
 ## Fonti

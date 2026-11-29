@@ -55,7 +55,7 @@ Sơ cứu hiện trường theo thứ tự ưu tiên: đường hô hấp, hô h
 1. Làm mát bằng nước sạch chảy trong 20 phút.
 2. Phủ bằng gạc sạch không dính.
 3. Không làm vỡ bọt nước.
-4. Không bơm bơm, dầu hay đá.
+4. Không bôi bơ, dầu hay đá.
 
 ### Phòng sốc
 
@@ -73,7 +73,7 @@ Sơ cứu hiện trường theo thứ tự ưu tiên: đường hô hấp, hô h
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-02-20
 
 ## Nguồn

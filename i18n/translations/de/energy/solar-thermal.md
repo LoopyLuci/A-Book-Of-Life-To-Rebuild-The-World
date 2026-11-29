@@ -75,7 +75,7 @@ sterilization, and drying. Simpler and cheaper than photovoltaics.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-28
 
 ## Sources

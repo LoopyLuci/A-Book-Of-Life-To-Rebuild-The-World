@@ -71,7 +71,7 @@ Small turbines (1–10 kW) can charge batteries or pump water.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-22
 
 ## Sources

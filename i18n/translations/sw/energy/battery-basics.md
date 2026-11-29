@@ -68,7 +68,7 @@ rebuildable chemistry; lithium-ion is denser but harder to make from scratch.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-05-01
 
 ## Sources

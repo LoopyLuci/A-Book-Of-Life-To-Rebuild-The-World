@@ -55,13 +55,13 @@ duurzame bouwwerken — huizen, kilns, ovens, schoorstenen.
 
 ### Keuren
 
-- Een gebakken stein klingt als erop wordt geslagen.
+- Een gebakken stein klinkt als erop wordt geslagen.
 - Een te weinig gebakken stein is dof en brokkelt.
 - Een te veel gebakken stein is glasachtig en verglaasd (goed voor kilns).
 
 ## Veiligheidsnotities
 
-- **Gele gevarenklasse:** siliciumstof in klei — draag een stofmasker bij droog
+- **Gele gevarenklasse:** silicastof in klei — draag een stofmasker bij droog
   mengen.
 - De klemoven geeft rook en CO vrij — houd hem op afstand van woningen.
 - Gebruik geen bakstenen uit onbekende bron voor oppervlakken die met voedsel in
@@ -69,7 +69,7 @@ duurzame bouwwerken — huizen, kilns, ovens, schoorstenen.
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-04-03
 
 ## Bronnen

@@ -19,6 +19,7 @@ sources:
 - title: FAO Soil Testing Guidelines
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-03-02'
 links: []
 geographic_applicability:

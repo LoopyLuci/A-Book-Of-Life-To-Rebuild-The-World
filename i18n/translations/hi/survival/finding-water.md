@@ -61,7 +61,7 @@ stagnant pools.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-12
 
 ## Sources

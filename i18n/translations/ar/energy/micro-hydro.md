@@ -66,7 +66,7 @@ in elevation. It is more reliable than wind or solar.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-25
 
 ## Sources

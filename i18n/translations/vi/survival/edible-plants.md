@@ -29,10 +29,10 @@ có thể, hãy dựa vào việc nhận dạng chắc chắn.
 Hãy học kỹ 10–20 loài cây trong sinh cảnh của bạn với sự chắc chắn tuyệt đối
 trước khi khẩn cấp. Ưu tiên:
 
-- Bồ công (mọi bộ phận đều ăn được)
-- Cây chữa thương Plantain (lá, hạt)
-- Cỏ phúc (thân rễ, mầm, phấn hoa)
-- Cỏ ba lớu (lá, hoa)
+- Bồ công anh (mọi bộ phận đều ăn được)
+- Mã đề (lá, hạt)
+- Cỏ nến (thân rễ, mầm, phấn hoa)
+- Cỏ ba lá (lá, hoa)
 - Hạt sồi (đã ngâm rửa bớt chất chát)
 
 ### Phép thử ăn được phổ quát (Lựa chọn cuối cùng)
@@ -48,16 +48,16 @@ trước khi khẩn cấp. Ưu tiên:
 
 ### Các họ nguy hiểm (Không bao giờ ăn trừ khi là chuyên gia)
 
-- Apiaceae (độc cỏ, độc cỏ nước) — họ cà rốt, cực kỳ độc
-- Solanaceae (cà chua độc, datura) — nhiều chất kiềm độc
-- Euphorbiaceae (xà tinh) — mủ sữa gây bỏng
+- Apiaceae (độc cần, cần nước độc) — họ cà rốt, cực kỳ độc
+- Solanaceae (họ cà, cà độc dược) — nhiều chất kiềm độc
+- Euphorbiaceae (họ Thầu dầu) — mủ sữa gây bỏng
 - Nấm — trừ khi nhận dạng 100%, không bao giờ ăn
 
 ### Chế biến
 
 - Đun sôi hầu hết rau hoang dã hai lần, bỏ nước, để loại oxalat và chất chát.
 - Ngâm hạt sồi trong nước lạnh 3 ngày, thay nước hai lần mỗi ngày.
-- Nấu chín thân rễ cỏ phúc; bóc lớp vỏ xơ bên ngoài.
+- Nấu chín thân rễ cỏ nến; bóc lớp vỏ xơ bên ngoài.
 
 ## Lưu ý an toàn
 
@@ -69,7 +69,7 @@ trước khi khẩn cấp. Ưu tiên:
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-02-15
 
 ## Nguồn

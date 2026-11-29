@@ -21,6 +21,7 @@ sources:
 - title: NREL Small Wind Guide
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-04-22'
 links: []
 geographic_applicability:

@@ -20,6 +20,7 @@ sources:
 - title: US Bureau of Mines cement reports
 verification:
   status: draft
+  notes: "Untranslated: this file repeats the English entry. Translation pending; not reviewed by a human speaker."
   date: '2026-04-06'
 links: []
 geographic_applicability:

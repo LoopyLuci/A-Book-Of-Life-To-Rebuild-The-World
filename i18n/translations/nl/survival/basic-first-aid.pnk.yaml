@@ -16,6 +16,7 @@ sources:
     license: public-domain
 verification:
   status: draft
+  notes: "AI review (Claude), 2026-11-28: checked against English; 1 fixes; not reviewed by a human speaker."
   date: "2026-02-20"
 links:
   - pnk:01M52TVK0262WR91WPZ1FVPE6X/health/wound-care

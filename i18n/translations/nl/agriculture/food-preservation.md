@@ -9,7 +9,7 @@ is geen zelfstandige informatiebron.*
 ## Overzicht
 
 Conserveren strekt de oogst de winter door. Methoden: drogen, zouten, roken,
-inblikken, fermenteren en bewaren in een aardappelskelder.
+inblikken, fermenteren en bewaren in een wortelkelder.
 
 ## Vereisten
 
@@ -21,7 +21,7 @@ inblikken, fermenteren en bewaren in een aardappelskelder.
 - Zout
 - Glazen potten met deksels
 - Rookhuis
-- Aardappelskelder
+- Wortelkelder
 
 ## Werkwijze
 
@@ -42,7 +42,7 @@ inblikken, fermenteren en bewaren in een aardappelskelder.
 ### Roken
 
 1. Maak een klein vuur in een rookhuis.
-2. Gebruik hardhout (hickory, eik, appel). Nooit keverhoudend naaldhout.
+2. Gebruik hardhout (hickory, eik, appel). Nooit harsrijk naaldhout.
 3. Koud roken (20–30 °C) gedurende 1–3 dagen voor conservering.
 4. Warm roken (60–80 °C) voor direct verbruik.
 
@@ -55,7 +55,7 @@ inblikken, fermenteren en bewaren in een aardappelskelder.
 
 ### Inblikken onder druk (niet-zure voedingsmiddelen)
 
-1. Gebruik een weckpot onder druk bij 10 PSI (115 °C) voor niet-zure
+1. Gebruik een drukinmaakpan bij 10 PSI (115 °C) voor niet-zure
    voedingsmiddelen (vlees, bonen).
 2. Inblikken in een waterbad doodt **geen** botulismesporen.
 
@@ -66,7 +66,7 @@ inblikken, fermenteren en bewaren in een aardappelskelder.
 3. Fermenteer 1–4 weken bij 18–22 °C.
 4. Koel het in de koelkast zodra het zuur smaakt.
 
-### Bewaren in de aardappelskelder
+### Bewaren in de wortelkelder
 
 1. Ideaal: 0–4 °C, 90–95% luchtvochtigheid, donker.
 2. Bewaar wortelgroenten in zand of stro.
@@ -81,7 +81,7 @@ inblikken, fermenteren en bewaren in een aardappelskelder.
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-03-18
 
 ## Bronnen

@@ -45,7 +45,7 @@ zorludur.
 ### Şarj
 
 1. **Ana şarj:** sabit akımla 14.4 V'a kadar.
-2. **Dengeleme:** akım kapasitenin 3% seviyesine düşene kadar 14.4 V sabit
+2. **Absorpsiyon:** akım kapasitenin 3% seviyesine düşene kadar 14.4 V sabit
    gerilimde.
 3. **Saklama:** korumayı sürdürmek için 13.6 V.
 
@@ -72,7 +72,7 @@ zorludur.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-05-01
 
 ## Kaynaklar

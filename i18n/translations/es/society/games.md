@@ -97,7 +97,7 @@ teaching, and community bonding.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-07-22
 
 ## Sources

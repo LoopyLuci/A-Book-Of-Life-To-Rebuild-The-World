@@ -57,7 +57,7 @@ Keluarga tanaman:
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-03-10
 
 ## Sumber

@@ -21,7 +21,7 @@ vũ khí, phụ kiện kim loại và đinh ốc.
 - Lò rèn (đất sét hoặc thép)
 - Đe (hoặc đá đặc)
 - Búa (2–4 kg)
-- Kìm cầu
+- Kìm kẹp
 - Bể tôi (dầu hoặc nước)
 - Than củi
 
@@ -63,7 +63,7 @@ vũ khí, phụ kiện kim loại và đinh ốc.
 1. **Ủ (annealing):** nung tới màu đỏ, nguội chậm trong tro.
 2. **Chuẩn hoá (normalizing):** nung tới màu đỏ, làm nguội bằng không khí.
 3. **Làm cứng (hardening):** nung tới màu đỏ, tôi trong dầu hoặc nước.
-4. **Làm giàu (tempering):** nung lại tới 200–300°C (màu rơm đến tím), rồi để
+4. **Ram (tempering):** nung lại tới 200–300°C (màu rơm đến tím), rồi để
    nguội.
 
 ## Lưu ý an toàn
@@ -77,7 +77,7 @@ vũ khí, phụ kiện kim loại và đinh ốc.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-03-28
 
 ## Nguồn

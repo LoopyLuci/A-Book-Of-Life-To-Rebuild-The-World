@@ -85,7 +85,7 @@ lubang tanah.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-03-18
 
 ## Sumber

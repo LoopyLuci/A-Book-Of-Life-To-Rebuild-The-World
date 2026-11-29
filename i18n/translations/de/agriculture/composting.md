@@ -61,7 +61,7 @@ carbon ("browns"), nitrogen ("greens"), water, and air.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-05
 
 ## Sources

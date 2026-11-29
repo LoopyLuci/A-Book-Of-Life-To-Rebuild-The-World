@@ -20,7 +20,7 @@ ardından kanama kontrolü, ardından şokun önlenmesi. Kesin tedavi
 
 - Temiz bez
 - Kaynatılmış su
-- Geçici atkılar
+- Geçici ateller
 - Bal (antimikrobiyal)
 
 ## Uygulama
@@ -44,10 +44,10 @@ ardından kanama kontrolü, ardından şokun önlenmesi. Kesin tedavi
 3. Ciddiyse yaranın 5-7 cm üzerine turnike uygulayın.
 4. Turnike uygulama zamanını not edin; sahada çıkarmayın.
 
-### Kırık Atkılaması
+### Kırık Atelleme
 
 1. Kırığın üstündeki ve altındaki eklemleri sabitleyin.
-2. Atkının altına dolgu koyun.
+2. Atelin altına dolgu koyun.
 3. Önce ve sonra uç nabzı kontrol edin.
 
 ### Yanık Bakımı
@@ -73,7 +73,7 @@ ardından kanama kontrolü, ardından şokun önlenmesi. Kesin tedavi
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-02-20
 
 ## Kaynaklar

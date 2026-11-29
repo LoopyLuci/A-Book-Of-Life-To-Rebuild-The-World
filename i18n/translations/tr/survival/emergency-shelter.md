@@ -9,8 +9,8 @@ tek başına kaynağı değildir.*
 ## Genel Bakış
 
 Maruz kalma, açlık ya da susuzluktan daha hızlı öldürür. Bir barınak dört tehdide
-karo vermelidir: rüzgâr, yağmur, soğuk ve zemin iletimi. Öncelik sırası: zeminden
-yalıtın, rüzgârı engelleyin, yağmuru sızdırmaz yapın, ısıyı koruyun.
+karşı koymalıdır: rüzgâr, yağmur, soğuk ve zemin iletimi. Öncelik sırası: zeminden
+yalıtın, rüzgârı engelleyin, yağmuru akıtın, ısıyı koruyun.
 
 ## Ön Koşullar
 
@@ -18,7 +18,7 @@ yalıtın, rüzgârı engelleyin, yağmuru sızdırmaz yapın, ısıyı koruyun.
 
 ## Malzemeler ve Aletler
 
-- Debris (dallar, yapraklar, ot)
+- Döküntü (dallar, yapraklar, ot)
 - Halat (bkz. [İp ve Halat](../../../../domains/survival/rope-cordage.md))
 - Bıçak ya da keskin taş
 - Doğal rüzgâr kıranı olan bir yer (kayalık, ağaç, sırt)
@@ -29,12 +29,12 @@ yalıtın, rüzgârı engelleyin, yağmuru sızdırmaz yapın, ısıyı koruyun.
 
 1. Bir mahya direği bulun (3-4 m düz dal).
 2. Bir ucunu ağaç çatalına ya da kayaya sabitleyin; diğer ucunu Y biçiminde bir
-   destekle ayırın.
+   destekle tutun.
 3. Dalları mahya direğine 45° eğimle yaslayarak duvar oluşturun.
 4. Yaprak, yosun ya da kabukla örtün. Katman kalın olsun - en az 30 cm.
 5. Açıklıktan 1 m uzağa bir ateş yansıtıcı duvarı kurun.
 
-### Debris Kulübe
+### Döküntü Kulübe
 
 1. İki çatallı dal ve bir mahya direğiyle bir A çatısı kurun.
 2. Her iki yana 1 m kalınlıkta yaprak ve dal yığın.
@@ -55,15 +55,15 @@ yalıtın, rüzgârı engelleyin, yağmuru sızdırmaz yapın, ısıyı koruyun.
 - Asla doğrudan yere yatmayın - zemin iletimi ısıyı havadan 25 kat daha hızlı
   çalar.
 - Kar mağaraları havalandırma gerektirir; uyurken CO₂ birikir.
-- Baş üstündeki ölü ağaçlardan kaçının (dulluk ağaçları).
+- Baş üstündeki ölü ağaçlardan kaçının (düşebilecek ölü dallar).
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Test eden:** —
 - **Tarih:** 2026-02-10
 
 ## Kaynaklar
 
 - US Army FM 21-76 Survival Manual (kamu malı)
-- SAS Survival Handbook principles (paraphrased, public domain concepts)
+- SAS Survival Handbook ilkeleri (özetlenmiş, kamu malı kavramlar)

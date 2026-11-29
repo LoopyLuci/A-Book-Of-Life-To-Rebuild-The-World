@@ -56,7 +56,7 @@ from the ground, block wind, shed rain, retain heat.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tested by:** —
 - **Date:** 2026-02-10
 

@@ -69,7 +69,7 @@ civilization. They store dry for years.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-03-12
 
 ## Sources

@@ -66,7 +66,7 @@ triangle (fuel, oxygen, heat) enables efficient stoves, kilns, and furnaces.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-16
 
 ## Sources

@@ -67,12 +67,12 @@ sulit dibuat dari nol.
 - **Bahaya merah:** Asam sulfat membakar. Timbal bersifat neurotoksik. Pakai
   sarung tangan, kacamata pengaman, dan apron. Kerjakan di ruang terbuka.
 - **Hidrogen eksplosif** selama pengisian — ventilasi.
-- Jangan pernah menyhort terminal; jangan pernah membalik polaritas.
+- Jangan pernah membuat hubungan singkat pada terminal; jangan pernah membalik polaritas.
 - Buang timbal dan asam dengan benar.
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-05-01
 
 ## Sumber

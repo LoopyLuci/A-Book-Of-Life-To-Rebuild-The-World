@@ -9,7 +9,7 @@ tek başına kaynağı değildir.*
 ## Genel Bakış
 
 Demircilik, dövme demiri ve çeliği ısıtarak ve çakarak biçimlendirir. Aletler,
-silahlar, bağlantı elemanları ve bağlantı parçaları üretir.
+silahlar, bağlantı elemanları ve demir aksesuarlar üretir.
 
 ## Ön Koşullar
 
@@ -29,7 +29,7 @@ silahlar, bağlantı elemanları ve bağlantı parçaları üretir.
 
 ### Demirci Ocağının Kurulması
 
-1. Merkezinde hava kanalı (tüyere) olan bir kil ocağak kurun.
+1. Merkezinde hava kanalı (tüyere) olan bir kil ocak kurun.
 2. Üfleyici ya da hava makinesini bağlayın.
 3. Kömürle doldurun; üstten tutuşturun.
 4. Hava üflemesi sıcaklığı 1,200-1,400 °C'ye çıkarır.
@@ -76,7 +76,7 @@ silahlar, bağlantı elemanları ve bağlantı parçaları üretir.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-03-28
 
 ## Kaynaklar

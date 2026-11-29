@@ -9,7 +9,7 @@ is geen zelfstandige informatiebron.*
 ## Overzicht
 
 Anaerobe vergisting van mest, keukenafval en gewasresten levert biogas
-(60% CH₄, 40% CO₂) plus een voedingsstofrijk afvalwater dat als meststof dient.
+(60% CH₄, 40% CO₂) plus een voedingsstofrijk digestaat dat als meststof dient.
 
 ## Vereisten
 
@@ -31,7 +31,7 @@ Anaerobe vergisting van mest, keukenafval en gewasresten levert biogas
 1. Graaf een put met een diameter van 2–3 m en een diepte van 2 m.
 2. Bouw een koepel van baksteen of beton over de opening met een gasuitlaat.
 3. Inlaatpijp onderaan voor de slurry.
-4. Uitlaatpijp voor het afvalwater op ⅔ hoogte.
+4. Uitlaatpijp voor het digestaat op ⅔ hoogte.
 5. Volume: 1 m³ per koe per dag.
 
 ### Drijvende trommel
@@ -73,11 +73,11 @@ Anaerobe vergisting van mest, keukenafval en gewasresten levert biogas
   Ga nooit in een digesterput — H₂S en CO₂ verdringen zuurstof.
 - Houd vlammen weg uit gaslekken.
 - Ventileer gasapparatuur die in een gesloten ruimte staat.
-- Het afvalwater is bijtend; draag handschoenen.
+- Het digestaat is bijtend; draag handschoenen.
 
 ## Verificatie
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Datum:** 2026-04-20
 
 ## Bronnen

@@ -27,15 +27,15 @@ Perawatan definitif ada di [Kesehatan](../../../../domains/health/README.md).
 
 ### Pemeriksaan ABC
 
-1. **Jalan napas:** kepalkan kepala ke belakang, angkat dagu. Bersihkan
+1. **Jalan napas:** tengadahkan kepala ke belakang, angkat dagu. Bersihkan
    penyumbat.
 2. **Pernapasan:** lihat, dengarkan, rasakan selama 10 detik.
-3. **Peredarahan:** periksa denyut karotis.
+3. **Peredaran darah:** periksa denyut karotis.
 
 ### CPR (Dewasa)
 
 1. 30 kompresi dada (kedalaman 5–6 cm) pada 100–120/menit.
-2. 2 napas pertolonganan.
+2. 2 napas bantuan.
 3. Ulangi. Lanjutkan sampai bantuan datang atau orang tersebut sadar.
 
 ### Pengendalian Perdarahan
@@ -60,7 +60,7 @@ Perawatan definitif ada di [Kesehatan](../../../../domains/health/README.md).
 
 ### Pencegahan Syok
 
-1. Baraskan orang; angkat kaki 30 cm.
+1. Baringkan orang; angkat kaki 30 cm.
 2. Jaga agar tetap hangat.
 3. Jangan beri apa pun lewat mulut jika tidak sadar.
 
@@ -75,7 +75,7 @@ Perawatan definitif ada di [Kesehatan](../../../../domains/health/README.md).
 
 ## Verifikasi
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Tanggal:** 2026-02-20
 
 ## Sumber

@@ -1,4 +1,4 @@
-# Fabbricazione del ferro
+# Forgiatura
 
 > **Domain:** materials | **Difficulty:** journeyman | **Safety:** red
 
@@ -29,7 +29,7 @@ Produce attrezzi, armi, ferramenta e fissaggi.
 
 ### Allestimento della fucina
 
-1. Costruisci un focolare in argilla con una tuia al centro.
+1. Costruisci un focolare in argilla con un ugello di insufflazione al centro.
 2. Collega mantici o soffiatore.
 3. Riempi di carbone di legna; accendi dall'alto.
 4. Il getto d'aria alza la temperatura a 1,200–1,400°C.
@@ -51,7 +51,7 @@ Produce attrezzi, armi, ferramenta e fissaggi.
 ### Rifollitura
 
 1. Scalda l'estremità.
-2. Batte verso il basso sull'incudine; lo spessore aumenta, la lunghezza
+2. Batti verso il basso sull'incudine; lo spessore aumenta, la lunghezza
    diminuisce.
 
 ### Saldatura (a forgiatura)
@@ -80,7 +80,7 @@ Produce attrezzi, armi, ferramenta e fissaggi.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-03-28
 
 ## Fonti

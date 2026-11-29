@@ -1,4 +1,4 @@
-# Hầm khí sinh hữu cơ
+# Hầm khí sinh học
 
 > **Domain:** energy | **Difficulty:** journeyman | **Safety:** red
 
@@ -9,7 +9,7 @@ thông tin duy nhất.*
 ## Tổng quan
 
 Phân giải yếm khí của phân chuồng, rác thực phẩm và tàn dư cây trồng tạo ra
-khí sinh hữu cơ (60% CH₄, 40% CO₂) cùng dòng nước thải giàu dinh dưỡng để
+khí sinh học (60% CH₄, 40% CO₂) cùng dịch sau phân giải giàu dinh dưỡng để
 làm phân bón.
 
 ## Điều kiện tiên quyết
@@ -32,14 +32,14 @@ làm phân bón.
 1. Đào hố đường kính 2–3 m, sâu 2 m.
 2. Xây vòm gạch hoặc bê tông phía trên với cửa thoát khí.
 3. Ống dẫn vào ở đáy cho bùn hữu cơ.
-4. Ống thoát cho nước thải ở chiều cao ⅔.
+4. Ống thoát cho dịch sau phân giải ở chiều cao ⅔.
 5. Thể tích: 1 m³ cho mỗi con bò mỗi ngày.
 
 ### Trống nổi
 
 1. Đào một hố hình trụ.
 2. Đặt một thùng thép úp ngược lên trên — nó nổi lên theo áp suất khí.
-3. Cửa thoát khí từ đáy thùng.
+3. Cửa thoát khí từ đỉnh thùng.
 
 ### Ống mềm (dẻo)
 
@@ -54,31 +54,31 @@ làm phân bón.
 - Rác thực phẩm: ủ trước, rồi cho ăn
 - Tỷ lệ C:N: 20–30:1
 - pH: 6.8–7.4
-- Nhiệt độ: 30–40°C (mesophilic)
+- Nhiệt độ: 30–40°C (trung ôn)
 
 ### Thời gian lưu giữ
 
 - 15–30 ngày ở 35°C.
 - 40–60 ngày ở 20°C.
 
-### Sử dụng khí sinh hữu cơ
+### Sử dụng khí sinh học
 
 - Đốt trực tiếp trong bếp (điều chỉnh lượng gió cho methane).
-- 1 m³ khí sinh hữu cơ ≈ 0.6 L xăng ≈ 6 kWh.
+- 1 m³ khí sinh học ≈ 0.6 L xăng ≈ 6 kWh.
 - 1 con bò cho ra ~0.4 m³/ngày.
 
 ## Lưu ý an toàn
 
-- **Nguy hiểm mức đỏ:** Khí sinh hữu cơ gây nổ (5–15% trong không khí) và có
+- **Nguy hiểm mức đỏ:** Khí sinh học gây nổ (5–15% trong không khí) và có
   thể gây ngạt thở. Không bao giờ bước vào hầm khí — H₂S và CO₂ đẩy oxy ra
   ngoài.
 - Giữ ngọn lửa tránh xa chỗ rò khí.
 - Thông gió mọi thiết bị khí kín.
-- Nước thải có tính ăn mòn; hãy đeo găng tay.
+- Dịch sau phân giải có tính ăn mòn; hãy đeo găng tay.
 
 ## Kiểm chứng
 
-- **Trạng thái:** peer-reviewed
+- **Trạng thái:** draft
 - **Ngày:** 2026-04-20
 
 ## Nguồn

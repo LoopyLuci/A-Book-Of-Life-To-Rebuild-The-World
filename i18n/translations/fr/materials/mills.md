@@ -67,7 +67,7 @@ water, wind, or animals. Mills are force multipliers for any community.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-04-12
 
 ## Sources

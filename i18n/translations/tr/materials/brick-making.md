@@ -19,7 +19,7 @@ evlerin, fırınların, ocakların, bacaların — belkemiğidir.
 ## Malzemeler ve Aletler
 
 - Kil (deneme: çatlamadan pürüzsüz bir sarmal hâline gelmeli)
-- Kum (temper)
+- Kum (katkı maddesi)
 - Su
 - Ahşap kalıplar
 - Fırın ya da kümeli pişirme
@@ -36,7 +36,7 @@ evlerin, fırınların, ocakların, bacaların — belkemiğidir.
 ### Kalıplama
 
 1. Kalıbı ıslatın; kumla pudralayın.
-2. Kilı kalıba sıkıca bastırın.
+2. Kili kalıba sıkıca bastırın.
 3. Fazlalığı bir tahtayla düzleyin.
 4. Kalıptan çıkarıp kurutma tahtasına alın.
 
@@ -49,7 +49,7 @@ evlerin, fırınların, ocakların, bacaların — belkemiğidir.
 ### Pişirme
 
 1. Bir kümeli pişirme kurun: tuğlaları ateş için aralık bırakarak istifleyin.
-2. Çamla örtün; tabanda hava kanalları bırakın.
+2. Çamurla örtün; tabanda hava kanalları bırakın.
 3. 24 saat yavaşça pişirin; tepe 900-1,000 °C'dir.
 4. Açmadan önce 2 gün soğutun.
 
@@ -68,7 +68,7 @@ evlerin, fırınların, ocakların, bacaların — belkemiğidir.
 
 ## Doğrulama
 
-- **Durum:** peer-reviewed
+- **Durum:** draft
 - **Tarih:** 2026-04-03
 
 ## Kaynaklar

@@ -36,7 +36,7 @@ cantina.
 ### Salatura
 
 1. Alterna gli alimenti con sale grosso (1 kg di sale per 4 kg di alimenti).
-2. Tieni sotto peso; mantiene immerso nella salamoia.
+2. Tieni sotto peso; mantieni immerso nella salamoia.
 3. È pronto in 2–6 settimane.
 4. Risciacqua prima di mangiare.
 
@@ -53,7 +53,7 @@ cantina.
 1. Sterilizza i barattoli in acqua bollente.
 2. Riempi con l'alimento caldo, lasciando 1 cm di spazio di testa.
 3. Sigilla; tratta in acqua bollente per il tempo indicato dalla ricetta.
-4. Raffredda; verifica il sigillo (il coperchio non deve fletterse).
+4. Raffredda; verifica il sigillo (il coperchio non deve flettersi).
 
 ### Inscatolamento in autoclave (alimenti a basso contenuto di acido)
 
@@ -85,7 +85,7 @@ cantina.
 
 ## Verifica
 
-- **Stato:** peer-reviewed
+- **Stato:** draft
 - **Data:** 2026-03-18
 
 ## Fonti

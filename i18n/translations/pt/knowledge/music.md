@@ -87,7 +87,7 @@ and heals trauma. Instruments can be built from local materials.
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-07-20
 
 ## Sources

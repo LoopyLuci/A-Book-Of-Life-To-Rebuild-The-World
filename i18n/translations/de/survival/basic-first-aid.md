@@ -72,7 +72,7 @@ bleeding control, then shock prevention. Definitive care is in
 
 ## Verification
 
-- **Status:** peer-reviewed
+- **Status:** draft
 - **Date:** 2026-02-20
 
 ## Sources
