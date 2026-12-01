@@ -19,7 +19,7 @@ tools_required: []
 sources:
 - title: US Bureau of Mines cement reports
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-06'
 links: []
 geographic_applicability:

@@ -15,7 +15,7 @@ sources:
   - title: FAO木炭製造マニュアル
     license: public-domain
 verification:
-  status: field-tested
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ja

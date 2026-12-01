@@ -15,7 +15,7 @@ sources:
   - title: USDA Evde Konserveleme Kılavuzu
   - title: FAO Gıda Koruma El Kitabı
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability:
   - universal

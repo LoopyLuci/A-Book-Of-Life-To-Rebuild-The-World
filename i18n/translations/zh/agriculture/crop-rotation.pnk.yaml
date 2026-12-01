@@ -19,7 +19,7 @@ sources:
 - title: USDA Crop Rotation Guide
 - title: FAO Sustainable Agriculture
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-03-10'
 links: []
 geographic_applicability:

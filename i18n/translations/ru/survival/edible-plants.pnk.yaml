@@ -14,7 +14,7 @@ tools_required: []
 sources:
 - title: 'FM 21-76 армии США: руководство по выживанию'
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: ru

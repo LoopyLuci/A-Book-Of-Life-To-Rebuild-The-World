@@ -15,7 +15,7 @@ sources:
   - title: Manual Biogas FAO
   - title: Ringkasan Biogas GTZ
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: id

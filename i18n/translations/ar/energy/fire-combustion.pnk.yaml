@@ -19,7 +19,7 @@ sources:
 - title: US DOE Combustion Handbook
 - title: FAO Wood Energy
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-16'
 links: []
 geographic_applicability:

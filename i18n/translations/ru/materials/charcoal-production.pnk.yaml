@@ -14,7 +14,7 @@ tools_required: []
 sources:
 - title: Руководство ФАО по производству угля
 verification:
-  status: field-tested
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ru

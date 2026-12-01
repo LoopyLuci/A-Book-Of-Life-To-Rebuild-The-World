@@ -15,7 +15,7 @@ sources:
 - title: Полное руководство USDA по домашнему консервированию
 - title: Руководство ФАО по консервированию продуктов
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ru

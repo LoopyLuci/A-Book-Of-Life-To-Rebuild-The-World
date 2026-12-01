@@ -18,7 +18,7 @@ sources:
 - title: US Army FM 21-76 Survival Manual
 - title: ICAO Search and Rescue Manual
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-02-22'
 links: []
 geographic_applicability:

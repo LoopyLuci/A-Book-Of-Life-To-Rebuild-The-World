@@ -16,7 +16,7 @@ sources:
   - title: USDA Composting Guide
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
   date: "2026-03-05"
 links: []
 geographic_applicability: [universal]

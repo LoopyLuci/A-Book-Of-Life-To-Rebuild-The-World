@@ -14,7 +14,7 @@ tools_required: []
 sources:
   - title: US Army FM 21-76 Survival Manual
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: vi

@@ -19,7 +19,7 @@ tools_required: []
 sources:
 - title: USDA Seed Saving Guide
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-03-08'
 links: []
 geographic_applicability:

@@ -18,7 +18,7 @@ sources:
 - title: USDA Soil Survey Manual
 - title: FAO Soil Testing Guidelines
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-03-02'
 links: []
 geographic_applicability:

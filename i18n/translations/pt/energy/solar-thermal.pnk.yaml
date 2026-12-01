@@ -19,7 +19,7 @@ sources:
 - title: NREL Solar Thermal Guide
 - title: Solar Cookers International
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-28'
 links: []
 geographic_applicability:

@@ -18,7 +18,7 @@ sources:
   - title: US Army Battery Manual
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
   date: "2026-05-01"
 links: []
 geographic_applicability: [universal]

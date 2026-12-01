@@ -15,7 +15,7 @@ sources:
 - title: 'FM 21-76 армии США: руководство по выживанию'
 - title: Руководство ВОЗ по аварийному водоснабжению
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, arid, tropical]
 language: ru

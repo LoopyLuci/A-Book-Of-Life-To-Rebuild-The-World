@@ -17,7 +17,7 @@ sources:
   - title: WHO 緊急給水ガイドライン
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, arid, tropical]
 language: ja

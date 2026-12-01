@@ -19,7 +19,7 @@ tools_required: []
 sources:
 - title: FAO Leather Processing Manual
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-14'
 links: []
 geographic_applicability:

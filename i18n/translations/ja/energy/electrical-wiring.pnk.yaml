@@ -15,7 +15,7 @@ sources:
   - title: 米国陸軍電気マニュアル
     license: original
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: ja

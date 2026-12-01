@@ -20,7 +20,7 @@ tools_required: []
 sources:
 - title: NREL Small Wind Guide
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-22'
 links: []
 geographic_applicability:

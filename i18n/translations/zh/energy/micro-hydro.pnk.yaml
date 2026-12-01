@@ -20,7 +20,7 @@ sources:
 - title: US DOE Micro-Hydro Guide
 - title: Practical Action Micro-Hydro
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-04-25'
 links: []
 geographic_applicability:

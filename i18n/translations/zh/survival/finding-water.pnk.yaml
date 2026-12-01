@@ -18,7 +18,7 @@ sources:
 - title: US Army FM 21-76 Survival Manual
 - title: WHO Emergency Water Supply Guidelines
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-02-12'
 links:
 - pnk:01HZX0K8J9Q7R3VY6T2M4B8N1Q/survival/water-purification

@@ -17,7 +17,7 @@ sources:
   - title: GTZバイオガス・ダイジェスト
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [temperate, tropical]
 language: ja

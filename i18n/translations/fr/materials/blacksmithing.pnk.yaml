@@ -20,7 +20,7 @@ tools_required: []
 sources:
 - title: US Navy Blacksmithing Manual
 verification:
-  status: peer-reviewed
+  status: draft
   date: '2026-03-28'
 links: []
 geographic_applicability:

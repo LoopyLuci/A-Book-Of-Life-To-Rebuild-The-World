@@ -15,7 +15,7 @@ sources:
   - title: Handbook Baterai US DOE
   - title: Manual Baterai US Army
 verification:
-  status: peer-reviewed
+  status: draft
 links: []
 geographic_applicability: [universal]
 language: id

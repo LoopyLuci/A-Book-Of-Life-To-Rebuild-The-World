@@ -15,7 +15,7 @@ sources:
   - title: US Army FM 21-76 Survival Manual
     license: public-domain
 verification:
-  status: peer-reviewed
+  status: draft
   reviewers: [TBD]
   date: "2026-02-10"
 links:
