@@ -102,6 +102,14 @@ Create `local.properties` (gitignored) if the SDK is not auto-detected:
 sdk.dir=/path/to/Android/Sdk
 ```
 
+On Windows, write the SDK path so Java's properties parser reads it correctly. A single backslash is an escape there, so a path copied as `sdk.dir=C:\Users\...` is read wrong and the build fails. Use forward slashes, or double every backslash:
+
+```properties
+sdk.dir=C:/Users/you/AppData/Local/Android/Sdk
+```
+
+Each git worktree needs its own `local.properties`. The file is gitignored, so a new checkout does not get one.
+
 ## Testing
 
 ```bash
