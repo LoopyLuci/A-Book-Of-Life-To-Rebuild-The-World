@@ -1,0 +1,42 @@
+id: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+translation_of: pnk:01M8FQQYH86CCENVFTQPQS9H02/quantum/quantum-control-electronics
+language: it
+title: Elettronica di controllo quantistica
+domain: quantum
+tags:
+- quantistico
+- qubit-superconduttivi
+- elettronica-di-controllo
+- microonde
+difficulty: journeyman
+safety: green
+time_to_complete: hours
+sources:
+- title: Superconducting quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Superconducting_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+- title: Arbitrary waveform generator
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Arbitrary_waveform_generator
+  license: CC-BY-SA-4.0
+  language: en
+- title: In-phase and quadrature components
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/In-phase_and_quadrature_components
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantencomputer
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantencomputer
+  license: CC-BY-SA-4.0
+  language: de
+- title: Flux Quantum Electronics
+  author: National Institute of Standards and Technology
+  url: https://www.nist.gov/programs-projects/flux-quantum-electronics
+  license: public-domain
+  language: en
+verification:
+  status: draft
+  notes: "Machine translation of the English entry, not reviewed by a speaker. Review pending."

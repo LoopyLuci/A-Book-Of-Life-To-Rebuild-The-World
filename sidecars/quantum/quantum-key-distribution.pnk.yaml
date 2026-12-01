@@ -1,0 +1,59 @@
+id: pnk:01M8FX95X3JQ4GHZ4SQ7Y31P8F/quantum/quantum-key-distribution
+title: Quantum Key Distribution Basics
+domain: quantum
+tags:
+- quantum
+- cryptography
+- key-distribution
+- bb84
+- qkd
+difficulty: journeyman
+safety: green
+time_to_complete: hours
+cost: low
+hazards:
+- 'Key reuse: a one-time pad key must never be reused, in whole or in part, or its security is lost.'
+- Quantum key distribution usually relies on an authenticated classical channel, which needs a symmetric key or public keys already in place.
+- If the measured error rate is above the threshold, no secure key is possible, and the key must be discarded.
+yield: ''
+season: ''
+storage: ''
+resource_budget:
+  batch: ''
+  labor_hours: 0
+  energy_kwh: 0
+  water_liters: 0
+lifespan: ''
+maintenance: ''
+limits: []
+prerequisites: []
+materials_required: []
+tools_required: []
+links: []
+geographic_applicability:
+- universal
+language: en
+media: []
+sources:
+- title: Quantum key distribution
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Quantum_key_distribution
+  license: CC-BY-SA-4.0
+  language: en
+- title: BB84
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/BB84
+  license: CC-BY-SA-4.0
+  language: en
+- title: One-time pad
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/One-time_pad
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantenschlüsselaustausch
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantenschl%C3%BCsselaustausch
+  license: CC-BY-SA-4.0
+  language: de
+verification:
+  status: draft

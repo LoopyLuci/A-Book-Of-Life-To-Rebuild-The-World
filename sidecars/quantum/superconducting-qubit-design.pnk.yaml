@@ -1,0 +1,64 @@
+id: pnk:01M8FX5C7MWAVF39283E68K3XG/quantum/superconducting-qubit-design
+title: Superconducting Qubit Design
+domain: quantum
+tags:
+- quantum
+- superconducting-qubits
+- transmon
+- josephson-junction
+- qubit-design
+difficulty: master
+safety: green
+time_to_complete: hours
+cost: low
+hazards:
+- 'Cryogenic operation: superconducting qubits must be cooled to ultra-cold temperatures. Only trained staff operate cryostats, under the manufacturer''s procedures.'
+- 'Fabrication and test: this entry gives no fabrication, wiring or test steps.'
+- A design with a small Josephson-to-charging energy ratio is sensitive to charge noise, and one with too little anharmonicity cannot be addressed selectively. Check the design against a primary source.
+yield: ''
+season: ''
+storage: ''
+resource_budget:
+  batch: ''
+  labor_hours: 0
+  energy_kwh: 0
+  water_liters: 0
+lifespan: ''
+maintenance: ''
+limits: []
+prerequisites: []
+materials_required: []
+tools_required: []
+links: []
+geographic_applicability:
+- universal
+language: en
+media: []
+sources:
+- title: Transmon
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Transmon
+  license: CC-BY-SA-4.0
+  language: en
+- title: Josephson effect
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Josephson_effect
+  license: CC-BY-SA-4.0
+  language: en
+- title: Josephson-Effekt
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Josephson-Effekt
+  license: CC-BY-SA-4.0
+  language: de
+- title: Circuit quantum electrodynamics
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Circuit_quantum_electrodynamics
+  license: CC-BY-SA-4.0
+  language: en
+- title: Superconducting quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Superconducting_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+verification:
+  status: draft

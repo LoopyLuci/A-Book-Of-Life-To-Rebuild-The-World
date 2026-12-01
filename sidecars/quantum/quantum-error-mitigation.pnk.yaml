@@ -1,0 +1,57 @@
+id: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+title: Quantum Error Mitigation
+domain: quantum
+tags:
+- quantum
+- error-mitigation
+- noise
+- nisq
+difficulty: master
+safety: green
+time_to_complete: hours
+cost: low
+hazards:
+- Probabilistic error cancellation needs sampling overhead that scales exponentially with error rates, so it suits only low-noise circuits.
+- A mitigation method used outside its range can give a result that looks more precise than it is. Check results against a primary source.
+yield: ''
+season: ''
+storage: ''
+resource_budget:
+  batch: ''
+  labor_hours: 0
+  energy_kwh: 0
+  water_liters: 0
+lifespan: ''
+maintenance: ''
+limits: []
+prerequisites: []
+materials_required: []
+tools_required: []
+links: []
+geographic_applicability:
+- universal
+language: en
+media: []
+sources:
+- title: Noisy intermediate-scale quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Noisy_intermediate-scale_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantum error correction
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Quantum_error_correction
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantenfehlerkorrektur
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantenfehlerkorrektur
+  license: CC-BY-SA-4.0
+  language: de
+- title: Variational quantum eigensolver
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Variational_quantum_eigensolver
+  license: CC-BY-SA-4.0
+  language: en
+verification:
+  status: draft

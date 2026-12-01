@@ -1,0 +1,50 @@
+# Research ledger: quantum/quantum-key-distribution
+#
+# Every source below was opened in the built-in browser on 2026-11-27 and its
+# claims were read against the entry. The `confirmed` flag is an attestation by
+# the person who did that reading; scripts/corpus_pipeline.py checks the
+# structure, not the reading. All four sources are Wikipedia-family pages,
+# CC-BY-SA-4.0. A NIST search turned up only publication pages and PDFs that
+# could not be read in full, so none is listed.
+topic: quantum/quantum-key-distribution
+tags: [quantum, cryptography, key-distribution, bb84, qkd]
+time_to_complete: hours
+cost: low
+geographic_applicability: [universal]
+hazards:
+  - "Key reuse: a one-time pad key must never be reused, in whole or in part, or its security is lost."
+  - "Quantum key distribution usually relies on an authenticated classical channel, which needs a symmetric key or public keys already in place."
+  - "If the measured error rate is above the threshold, no secure key is possible, and the key must be discarded."
+sources:
+  - title: Quantum key distribution
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Quantum_key_distribution
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Materials & Tools, Procedure, Safety Notes]
+  - title: BB84
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/BB84
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Materials & Tools, Procedure]
+  - title: One-time pad
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/One-time_pad
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Procedure, Safety Notes]
+  - title: Quantenschlüsselaustausch
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Quantenschl%C3%BCsselaustausch
+    license: CC-BY-SA-4.0
+    language: de
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure]

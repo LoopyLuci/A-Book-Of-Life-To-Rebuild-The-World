@@ -1,0 +1,57 @@
+# Research ledger: quantum/superconducting-qubit-design
+#
+# Every source below was opened in the built-in browser on 2026-11-27 and its
+# claims were read against the entry. The `confirmed` flag is an attestation by
+# the person who did that reading; scripts/corpus_pipeline.py checks the
+# structure, not the reading. All five sources are Wikipedia-family pages,
+# CC-BY-SA-4.0. The figures the articles give for coherence times are left out.
+topic: quantum/superconducting-qubit-design
+tags: [quantum, superconducting-qubits, transmon, josephson-junction, qubit-design]
+time_to_complete: hours
+cost: low
+geographic_applicability: [universal]
+hazards:
+  - "Cryogenic operation: superconducting qubits must be cooled to ultra-cold temperatures. Only trained staff operate cryostats, under the manufacturer's procedures."
+  - "Fabrication and test: this entry gives no fabrication, wiring or test steps."
+  - "A design with a small Josephson-to-charging energy ratio is sensitive to charge noise, and one with too little anharmonicity cannot be addressed selectively. Check the design against a primary source."
+sources:
+  - title: Transmon
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Transmon
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure, Materials & Tools]
+  - title: Josephson effect
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Josephson_effect
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Materials & Tools]
+  - title: Josephson-Effekt
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Josephson-Effekt
+    license: CC-BY-SA-4.0
+    language: de
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Procedure]
+  - title: Circuit quantum electrodynamics
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Circuit_quantum_electrodynamics
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Materials & Tools, Procedure]
+  - title: Superconducting quantum computing
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Superconducting_quantum_computing
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure, Safety Notes]

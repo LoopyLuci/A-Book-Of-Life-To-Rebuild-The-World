@@ -1,0 +1,50 @@
+# Research ledger: quantum/quantum-error-mitigation
+#
+# Every source below was opened in the built-in browser on 2026-11-27 and its
+# claims were read against the entry. The `confirmed` flag is an attestation by
+# the person who did that reading; scripts/corpus_pipeline.py checks the
+# structure, not the reading. The en.wikipedia address "Quantum error
+# mitigation" redirects to the NISQ article, so the redirect target is cited.
+# No US federal, arXiv or other allowed-licence source was found that states
+# these methods; all four sources are Wikipedia-family pages, CC-BY-SA-4.0.
+topic: quantum/quantum-error-mitigation
+tags: [quantum, error-mitigation, noise, nisq]
+time_to_complete: hours
+cost: low
+geographic_applicability: [universal]
+hazards:
+  - "Probabilistic error cancellation needs sampling overhead that scales exponentially with error rates, so it suits only low-noise circuits."
+  - "A mitigation method used outside its range can give a result that looks more precise than it is. Check results against a primary source."
+sources:
+  - title: Noisy intermediate-scale quantum computing
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Noisy_intermediate-scale_quantum_computing
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure, Materials & Tools, Safety Notes]
+  - title: Quantum error correction
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Quantum_error_correction
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview]
+  - title: Quantenfehlerkorrektur
+    author: Wikipedia contributors
+    url: https://de.wikipedia.org/wiki/Quantenfehlerkorrektur
+    license: CC-BY-SA-4.0
+    language: de
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview]
+  - title: Variational quantum eigensolver
+    author: Wikipedia contributors
+    url: https://en.wikipedia.org/wiki/Variational_quantum_eigensolver
+    license: CC-BY-SA-4.0
+    language: en
+    accessed: 2026-11-27
+    confirmed: true
+    supports: [Overview, Procedure]

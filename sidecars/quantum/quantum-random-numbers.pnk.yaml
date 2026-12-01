@@ -1,0 +1,58 @@
+id: pnk:01M8FX709X32SD3WEGE6PR5YZ4/quantum/quantum-random-numbers
+title: Quantum Random Number Generation
+domain: quantum
+tags:
+- quantum
+- random-numbers
+- entropy
+- trng
+- cryptography
+difficulty: apprentice
+safety: green
+time_to_complete: hours
+cost: low
+hazards:
+- 'Low-entropy output: cryptographic algorithms that use low-entropy random numbers can be completely broken.'
+- Statistical tests alone do not validate an entropy source. Validation is a separate step, under the NIST SP 800-90B tests.
+yield: ''
+season: ''
+storage: ''
+resource_budget:
+  batch: ''
+  labor_hours: 0
+  energy_kwh: 0
+  water_liters: 0
+lifespan: ''
+maintenance: ''
+limits: []
+prerequisites: []
+materials_required: []
+tools_required: []
+links: []
+geographic_applicability:
+- universal
+language: en
+media: []
+sources:
+- title: Hardware random number generator
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Hardware_random_number_generator
+  license: CC-BY-SA-4.0
+  language: en
+- title: Randomness extractor
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Randomness_extractor
+  license: CC-BY-SA-4.0
+  language: en
+- title: Random Bit Generation
+  author: National Institute of Standards and Technology
+  url: https://csrc.nist.gov/projects/random-bit-generation
+  license: public-domain
+  language: en
+- title: Zufallszahlengenerator
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Zufallszahlengenerator
+  license: CC-BY-SA-4.0
+  language: de
+verification:
+  status: draft

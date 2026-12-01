@@ -1,0 +1,37 @@
+id: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+translation_of: pnk:01M8FX3Y4ANA7ME3TERNJ35CJY/quantum/quantum-error-mitigation
+language: tr
+title: Kuantum Hata Azaltma
+domain: quantum
+tags:
+- kuantum
+- hata-azaltma
+- gurultu
+- nisq
+difficulty: master
+safety: green
+time_to_complete: hours
+sources:
+- title: Noisy intermediate-scale quantum computing
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Noisy_intermediate-scale_quantum_computing
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantum error correction
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Quantum_error_correction
+  license: CC-BY-SA-4.0
+  language: en
+- title: Quantenfehlerkorrektur
+  author: Wikipedia contributors
+  url: https://de.wikipedia.org/wiki/Quantenfehlerkorrektur
+  license: CC-BY-SA-4.0
+  language: de
+- title: Variational quantum eigensolver
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Variational_quantum_eigensolver
+  license: CC-BY-SA-4.0
+  language: en
+verification:
+  status: draft
+  notes: "Machine translation of the English entry, not reviewed by a speaker. Review pending."
