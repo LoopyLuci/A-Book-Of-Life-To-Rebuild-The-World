@@ -10,8 +10,10 @@ permissions:
 
 jobs:
   require-reviewers:
-    if: contains(github.event.pull_request.labels.*.name, 'peer-review')
-    runs-on: ubuntu-latest
+    if: |
+      (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) &&
+      contains(github.event.pull_request.labels.*.name, 'peer-review')
+    runs-on: [self-hosted, Linux, X64]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,9 +40,10 @@ jobs:
 
   auto-merge-if-verified:
     if: |
+      (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) &&
       contains(github.event.pull_request.labels.*.name, 'field-tested') &&
       github.actor != 'dependabot[bot]'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     steps:
       - uses: pascalgn/automerge-action@v0.16.4
         env:

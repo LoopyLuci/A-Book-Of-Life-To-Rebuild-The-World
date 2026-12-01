@@ -16,7 +16,8 @@ permissions:
 
 jobs:
   build-index:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,7 +35,8 @@ jobs:
           path: build/index.db
 
   build-offline-bundle:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     needs: build-index
     steps:
       - uses: actions/checkout@v4
@@ -57,7 +59,8 @@ jobs:
           path: build/offline-bundle
 
   build-images:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     needs: build-index
     steps:
       - uses: actions/checkout@v4
@@ -101,7 +104,8 @@ jobs:
             ghcr.io/${{ github.repository }}/rag:latest
 
   build-pi-image:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     needs: build-index
     steps:
       - uses: actions/checkout@v4
@@ -120,7 +124,8 @@ jobs:
           path: pi-build/a-book-of-life.img.xz
 
   publish-release:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     needs: [build-index, build-offline-bundle, build-images, build-pi-image]
     steps:
       - uses: actions/checkout@v4
