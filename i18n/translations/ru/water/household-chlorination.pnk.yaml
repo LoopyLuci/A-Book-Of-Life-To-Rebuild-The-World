@@ -1,0 +1,37 @@
+id: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+translation_of: pnk:01M8FPZSKBFXGHCZ01RNM0Q1B8/water/household-chlorination
+language: ru
+title: Бытовое хлорирование
+domain: water
+tags:
+- voda
+- dezinfektsiya
+- khlor
+- avariya
+difficulty: apprentice
+safety: yellow
+time_to_complete: minutes
+sources:
+- title: How to Make Water Safe in an Emergency
+  author: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/water-emergency/about/index.html
+  license: public-domain
+  language: en
+- title: Emergency Disinfection of Drinking Water
+  author: US Environmental Protection Agency
+  url: https://19january2017snapshot.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water_.html
+  license: public-domain
+  language: en
+- title: Cómo hacer que el agua sea segura en caso de emergencia
+  author: Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/water-emergency/es/about/how-to-make-water-safe.html
+  license: public-domain
+  language: es
+- title: Sodium hypochlorite
+  author: Wikipedia contributors
+  url: https://en.wikipedia.org/wiki/Sodium_hypochlorite
+  license: CC-BY-SA-4.0
+  language: en
+verification:
+  status: draft
+  notes: Machine translation of the English entry, not reviewed by a speaker. Review pending.

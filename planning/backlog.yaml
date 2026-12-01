@@ -1,0 +1,392 @@
+# Topic backlog toward 500 entries.
+#
+# This file is a plan, not a publication. Every topic here is `planned`: it has
+# no Markdown, no sidecar and no sources yet. Writing one goes through
+# scripts/corpus_pipeline.py (brief, research, source check, draft, audit).
+#
+# Totals: 208 entries are published today (207 before the pilot). This plan adds 292 more, which
+# reaches 500. The four proposed domains need the topic process in
+# docs/TOPICS.md (issue, maintainer discussion, seven-day comment) before any
+# of their entries are drafted. Existing domains need no new decision.
+#
+# Fields: slug (the file name), title, safety (green|yellow|red),
+# difficulty (novice|apprentice|journeyman|master).
+#
+# A domain's `target` is its final count: the entries already published there
+# plus the topics planned below. scripts/plan_topics.py checks that the two
+# agree and that the targets add up to target_total.
+target_total: 500
+domains:
+  survival:
+    target: 36
+    topics:
+      - {slug: shelter-insulation, title: Insulating a Shelter, safety: green, difficulty: novice}
+      - {slug: improvised-cooking, title: Improvised Cooking Methods, safety: yellow, difficulty: novice}
+      - {slug: container-making, title: Containers from Bark and Gourd, safety: green, difficulty: novice}
+      - {slug: heat-illness, title: Heat Illness and Prevention, safety: green, difficulty: novice}
+      - {slug: snakebite-first-aid, title: Snakebite First Aid, safety: green, difficulty: novice}
+      - {slug: fracture-splinting, title: Splinting Fractures, safety: yellow, difficulty: apprentice}
+      - {slug: burn-first-aid, title: Burn First Aid, safety: green, difficulty: novice}
+      - {slug: lost-person-procedures, title: Staying Found, safety: green, difficulty: novice}
+      - {slug: fire-suppression, title: Fire Suppression and Extinguishers, safety: yellow, difficulty: novice}
+      - {slug: earthquake-response, title: Earthquake Response, safety: yellow, difficulty: novice}
+      - {slug: flood-response, title: Flood Response and Evacuation, safety: yellow, difficulty: novice}
+      - {slug: poisonous-plant-recognition, title: Poisonous Plant Recognition, safety: green, difficulty: apprentice}
+      - {slug: emergency-sanitation, title: Emergency Sanitation, safety: green, difficulty: novice}
+      - {slug: weather-signs, title: Reading Weather Signs, safety: green, difficulty: novice}
+      - {slug: emergency-communication-kit, title: Emergency Communication Kit, safety: green, difficulty: novice}
+      - {slug: home-emergency-kit, title: Home Emergency Kit, safety: green, difficulty: novice}
+      - {slug: cold-water-immersion, title: Cold Water Immersion Response, safety: yellow, difficulty: apprentice}
+      - {slug: lightning-safety, title: Lightning Safety, safety: green, difficulty: novice}
+      - {slug: avalanche-awareness, title: Avalanche Awareness, safety: yellow, difficulty: apprentice}
+      - {slug: edge-tool-sharpening, title: Sharpening Edge Tools, safety: green, difficulty: novice}
+      - {slug: firewood-processing, title: Firewood Processing with Hand Tools, safety: yellow, difficulty: novice}
+      - {slug: carrying-water, title: Carrying and Transporting Water, safety: green, difficulty: novice}
+      - {slug: foot-care, title: Foot Care on the Move, safety: green, difficulty: novice}
+  water:
+    target: 30
+    topics:
+      - {slug: rainwater-first-flush, title: First-Flush Diverters, safety: green, difficulty: novice}
+      - {slug: rooftop-gutter-design, title: Rooftop Gutter Design, safety: green, difficulty: novice}
+      - {slug: cistern-sizing, title: Sizing a Rainwater Cistern, safety: green, difficulty: novice}
+      - {slug: biosand-filter, title: Biosand Filter Construction, safety: green, difficulty: apprentice}
+      - {slug: slow-sand-filtration, title: Slow Sand Filtration, safety: green, difficulty: apprentice}
+      - {slug: ceramic-pot-filters, title: Ceramic Pot Filters, safety: green, difficulty: apprentice}
+      - {slug: solar-disinfection, title: Solar Water Disinfection, safety: green, difficulty: novice}
+      - {slug: boiling-safety, title: Boiling Water Safely, safety: green, difficulty: novice}
+      - {slug: water-ph-hardness, title: Water pH and Hardness, safety: green, difficulty: novice}
+      - {slug: turbidity-measurement, title: Measuring Turbidity, safety: green, difficulty: novice}
+      - {slug: coliform-testing, title: Coliform Testing, safety: green, difficulty: apprentice}
+      - {slug: groundwater-survey, title: Groundwater Survey, safety: green, difficulty: apprentice}
+      - {slug: hand-auger-boreholes, title: Hand Auger Boreholes, safety: yellow, difficulty: apprentice}
+      - {slug: hand-pump-maintenance, title: Hand Pump Maintenance, safety: green, difficulty: novice}
+      - {slug: water-budget-drought, title: Water Budget in Drought, safety: green, difficulty: novice}
+      - {slug: solar-stills, title: Solar Stills, safety: green, difficulty: novice}
+      - {slug: fog-harvesting, title: Fog Harvesting, safety: green, difficulty: apprentice}
+      - {slug: dew-collection, title: Dew Collection, safety: green, difficulty: novice}
+      - {slug: constructed-wetlands, title: Constructed Wetlands for Wastewater, safety: green, difficulty: apprentice}
+      - {slug: gravity-distribution, title: Gravity-Fed Water Distribution, safety: yellow, difficulty: apprentice}
+      - {slug: sediment-settling-tanks, title: Sediment Settling Tanks, safety: green, difficulty: novice}
+      - {slug: water-meter-reading, title: Reading and Logging Water Use, safety: green, difficulty: novice}
+      - {slug: aquifer-recharge, title: Aquifer Recharge, safety: green, difficulty: apprentice}
+  agriculture:
+    target: 34
+    topics:
+      - {slug: green-manure-cover-crops, title: Green Manure and Cover Crops, safety: green, difficulty: novice}
+      - {slug: companion-planting, title: Companion Planting, safety: green, difficulty: novice}
+      - {slug: seed-starting-indoors, title: Starting Seeds Indoors, safety: green, difficulty: novice}
+      - {slug: vegetable-garden-layout, title: Vegetable Garden Layout, safety: green, difficulty: novice}
+      - {slug: orchard-establishment, title: Establishing a Fruit Orchard, safety: green, difficulty: apprentice}
+      - {slug: pruning-fruit-trees, title: Pruning Fruit Trees, safety: yellow, difficulty: apprentice}
+      - {slug: root-crop-storage, title: Storing Root Crops, safety: green, difficulty: novice}
+      - {slug: potato-cultivation, title: Potato Cultivation, safety: green, difficulty: novice}
+      - {slug: legume-nitrogen-fixing, title: Legumes and Nitrogen Fixing, safety: green, difficulty: novice}
+      - {slug: cheese-making-basics, title: Cheese Making Basics, safety: green, difficulty: apprentice}
+      - {slug: milking-by-hand, title: Milking by Hand, safety: green, difficulty: novice}
+      - {slug: poultry-housing, title: Backyard Poultry Housing, safety: green, difficulty: novice}
+      - {slug: rabbit-husbandry, title: Rabbit Husbandry, safety: green, difficulty: novice}
+      - {slug: small-fish-ponds, title: Small Fish Ponds, safety: green, difficulty: apprentice}
+      - {slug: hay-making, title: Hay Making and Drying, safety: yellow, difficulty: apprentice}
+      - {slug: livestock-fencing, title: Livestock Fencing, safety: green, difficulty: novice}
+      - {slug: rotational-grazing, title: Rotational Grazing, safety: green, difficulty: apprentice}
+      - {slug: mechanical-weed-control, title: Mechanical Weed Control, safety: green, difficulty: novice}
+      - {slug: integrated-pest-management, title: Integrated Pest Management, safety: green, difficulty: apprentice}
+      - {slug: hedgerow-windbreaks, title: Hedgerows and Windbreaks, safety: green, difficulty: novice}
+      - {slug: drip-irrigation-build, title: Building a Drip Irrigation Line, safety: green, difficulty: apprentice}
+      - {slug: greenhouse-construction, title: Greenhouse Construction, safety: green, difficulty: apprentice}
+      - {slug: worm-composting, title: Worm Composting, safety: green, difficulty: novice}
+  materials:
+    target: 34
+    topics:
+      - {slug: wire-drawing, title: Drawing Wire, safety: yellow, difficulty: apprentice}
+      - {slug: sand-casting, title: Sand Casting, safety: yellow, difficulty: apprentice}
+      - {slug: heat-treating-steel, title: Heat Treating Steel, safety: yellow, difficulty: apprentice}
+      - {slug: candle-making, title: Candle Making, safety: yellow, difficulty: novice}
+      - {slug: timber-preservation, title: Timber Preservation, safety: yellow, difficulty: apprentice}
+      - {slug: kiln-drying-lumber, title: Kiln-Drying Lumber, safety: yellow, difficulty: apprentice}
+      - {slug: natural-waxes-resins, title: Natural Waxes and Resins, safety: green, difficulty: novice}
+      - {slug: tallow-rendering, title: Rendering Tallow, safety: yellow, difficulty: novice}
+      - {slug: wood-ash-lye, title: Wood-Ash Lye, safety: yellow, difficulty: apprentice}
+      - {slug: bone-working, title: Working Bone, safety: green, difficulty: novice}
+      - {slug: horn-antler-working, title: Working Horn and Antler, safety: green, difficulty: novice}
+      - {slug: gypsum-plaster, title: Gypsum Plaster, safety: green, difficulty: apprentice}
+      - {slug: clay-soil-testing, title: Testing Clay Soils, safety: green, difficulty: novice}
+      - {slug: sandstone-quarrying, title: Quarrying Sandstone, safety: yellow, difficulty: apprentice}
+      - {slug: scrap-metal-sorting, title: Sorting Scrap Metal, safety: green, difficulty: novice}
+      - {slug: aluminium-casting, title: Casting Aluminium from Scrap, safety: yellow, difficulty: apprentice}
+      - {slug: bronze-casting, title: Bronze Casting, safety: yellow, difficulty: journeyman}
+      - {slug: hot-dip-tinning, title: Hot-Dip Tinning, safety: yellow, difficulty: apprentice}
+      - {slug: natural-rubber, title: Processing Natural Rubber, safety: green, difficulty: apprentice}
+      - {slug: mortar-testing, title: Testing Mortar and Concrete, safety: green, difficulty: apprentice}
+  energy:
+    target: 30
+    topics:
+      - {slug: passive-solar-design, title: Passive Solar Design, safety: green, difficulty: novice}
+      - {slug: charge-controllers, title: Battery Charge Controllers, safety: yellow, difficulty: apprentice}
+      - {slug: lead-acid-maintenance, title: Lead-Acid Battery Maintenance, safety: yellow, difficulty: apprentice}
+      - {slug: inverter-basics, title: Inverter Basics, safety: yellow, difficulty: apprentice}
+      - {slug: off-grid-sizing, title: Sizing an Off-Grid System, safety: green, difficulty: apprentice}
+      - {slug: electric-motors-generators, title: Electric Motors and Generators, safety: yellow, difficulty: apprentice}
+      - {slug: hand-crank-generators, title: Hand-Crank Generators, safety: green, difficulty: novice}
+      - {slug: waterwheel-design, title: Waterwheel Design, safety: yellow, difficulty: apprentice}
+      - {slug: heat-pump-basics, title: Heat Pump Basics, safety: yellow, difficulty: journeyman}
+      - {slug: efficient-cookstoves, title: Efficient Cookstoves, safety: yellow, difficulty: novice}
+      - {slug: thermal-mass-storage, title: Thermal Mass Heat Storage, safety: green, difficulty: novice}
+      - {slug: thermal-insulation, title: Thermal Insulation Materials, safety: green, difficulty: novice}
+      - {slug: household-energy-audit, title: Household Energy Audit, safety: green, difficulty: novice}
+      - {slug: passive-cooling-ice-houses, title: Passive Cooling and Ice Houses, safety: green, difficulty: novice}
+      - {slug: biomass-pellets, title: Biomass Pellet Production, safety: yellow, difficulty: apprentice}
+      - {slug: tidal-energy-basics, title: Tidal Energy Basics, safety: yellow, difficulty: journeyman}
+      - {slug: flywheel-storage, title: Flywheel Energy Storage, safety: red, difficulty: journeyman}
+      - {slug: power-measurement, title: Measuring Power and Energy, safety: green, difficulty: novice}
+      - {slug: circuit-protection, title: Fuses and Circuit Protection, safety: yellow, difficulty: apprentice}
+  construction:
+    target: 32
+    topics:
+      - {slug: foundation-design, title: Shallow Foundations, safety: yellow, difficulty: apprentice}
+      - {slug: dry-stone-walls, title: Dry Stone Walls, safety: yellow, difficulty: apprentice}
+      - {slug: rammed-earth-walls, title: Rammed Earth Walls, safety: green, difficulty: apprentice}
+      - {slug: adobe-block-making, title: Adobe Block Making, safety: green, difficulty: novice}
+      - {slug: roof-framing, title: Roof Framing, safety: yellow, difficulty: apprentice}
+      - {slug: thatched-roofs, title: Thatched Roofs, safety: green, difficulty: apprentice}
+      - {slug: riven-shingles, title: Riven Shingles, safety: green, difficulty: apprentice}
+      - {slug: doors-window-frames, title: Doors and Window Frames, safety: green, difficulty: apprentice}
+      - {slug: stair-building, title: Stair Building, safety: yellow, difficulty: journeyman}
+      - {slug: lime-plaster, title: Plastering with Lime, safety: green, difficulty: apprentice}
+      - {slug: earth-timber-floors, title: Earth and Timber Floors, safety: green, difficulty: apprentice}
+      - {slug: soakaway-septic, title: Soakaways and Septic Fields, safety: yellow, difficulty: apprentice}
+      - {slug: swales-contour-drains, title: Swales and Contour Drains, safety: green, difficulty: apprentice}
+      - {slug: retaining-walls, title: Retaining Walls, safety: yellow, difficulty: journeyman}
+      - {slug: scaffolding-basics, title: Scaffolding Basics, safety: yellow, difficulty: apprentice}
+      - {slug: fastener-selection, title: Nails, Bolts and Pegs, safety: green, difficulty: novice}
+      - {slug: carpentry-hand-tools, title: Carpentry Hand Tools, safety: green, difficulty: novice}
+      - {slug: glazing-windows, title: Glazing Windows, safety: green, difficulty: apprentice}
+      - {slug: natural-ventilation, title: Natural Ventilation in Buildings, safety: green, difficulty: novice}
+      - {slug: ferrocement-tanks, title: Ferrocement Water Tanks, safety: yellow, difficulty: apprentice}
+      - {slug: hand-hoisting, title: Hand Hoisting and Lifting, safety: red, difficulty: journeyman}
+  transport:
+    target: 26
+    topics:
+      - {slug: wheelbarrow-design, title: Wheelbarrow Design, safety: green, difficulty: novice}
+      - {slug: sledges-travois, title: Sledges and Travois, safety: green, difficulty: novice}
+      - {slug: animal-drawn-carts, title: Animal-Drawn Carts, safety: yellow, difficulty: apprentice}
+      - {slug: harness-yoke, title: Harness and Yoke Fitting, safety: yellow, difficulty: apprentice}
+      - {slug: draught-animal-training, title: Training Draught Animals, safety: yellow, difficulty: apprentice}
+      - {slug: saddle-fitting, title: Saddle Fitting, safety: yellow, difficulty: apprentice}
+      - {slug: wheel-spoke-making, title: Wheel and Spoke Making, safety: green, difficulty: journeyman}
+      - {slug: axle-lubrication, title: Axle Lubrication, safety: green, difficulty: novice}
+      - {slug: cart-brakes, title: Brakes for Carts and Wagons, safety: yellow, difficulty: apprentice}
+      - {slug: winter-transport, title: Winter Transport, safety: green, difficulty: novice}
+      - {slug: canal-locks, title: Canal Locks, safety: yellow, difficulty: journeyman}
+      - {slug: rowing-oars, title: Rowing and Oars, safety: yellow, difficulty: novice}
+      - {slug: ropeways-cable-hauling, title: Ropeways and Cable Hauling, safety: red, difficulty: journeyman}
+      - {slug: pulleys-block-tackle, title: Pulleys and Block and Tackle, safety: green, difficulty: novice}
+      - {slug: mechanical-advantage, title: Levers and Mechanical Advantage, safety: green, difficulty: novice}
+      - {slug: load-capacity-estimation, title: Estimating Load Capacity, safety: green, difficulty: apprentice}
+      - {slug: hand-vehicle-maintenance, title: Maintaining Hand-Powered Vehicles, safety: green, difficulty: novice}
+      - {slug: transport-scheduling, title: Transport Scheduling, safety: green, difficulty: apprentice}
+      - {slug: trail-building, title: Trail Building and Maintenance, safety: green, difficulty: apprentice}
+      - {slug: hitches-couplings, title: Hitches and Couplings, safety: yellow, difficulty: apprentice}
+  health:
+    target: 32
+    topics:
+      - {slug: hand-hygiene, title: Hand Hygiene, safety: green, difficulty: novice}
+      - {slug: first-aid-kit, title: Building a First-Aid Kit, safety: green, difficulty: novice}
+      - {slug: sprain-strain-care, title: Sprains and Strains, safety: green, difficulty: novice}
+      - {slug: head-injury-recognition, title: Head Injury Recognition, safety: yellow, difficulty: apprentice}
+      - {slug: choking-response, title: Choking Response, safety: green, difficulty: novice}
+      - {slug: cpr-adult-child, title: CPR for Adults and Children, safety: yellow, difficulty: apprentice}
+      - {slug: bleeding-control, title: Bleeding Control, safety: yellow, difficulty: apprentice}
+      - {slug: oral-rehydration, title: Oral Rehydration Solution, safety: green, difficulty: novice}
+      - {slug: nutrition-basics, title: Nutrition Basics, safety: green, difficulty: novice}
+      - {slug: scurvy-prevention, title: Scurvy and Vitamin C, safety: green, difficulty: novice}
+      - {slug: malaria-prevention, title: Malaria Prevention and Vector Control, safety: green, difficulty: apprentice}
+      - {slug: tuberculosis-basics, title: Tuberculosis Basics, safety: yellow, difficulty: apprentice}
+      - {slug: prenatal-care, title: Prenatal Care, safety: yellow, difficulty: apprentice}
+      - {slug: newborn-care, title: Newborn Care, safety: yellow, difficulty: apprentice}
+      - {slug: eye-injury-care, title: Eye Injuries, safety: green, difficulty: novice}
+      - {slug: medicinal-plant-identification, title: Medicinal Plant Identification, safety: yellow, difficulty: apprentice}
+      - {slug: camp-sanitation, title: Camp Sanitation, safety: green, difficulty: novice}
+      - {slug: poisoning-first-response, title: Poisoning First Response, safety: yellow, difficulty: apprentice}
+      - {slug: workplace-ergonomics, title: Workplace Ergonomics, safety: green, difficulty: novice}
+      - {slug: drowning-response, title: Drowning Response, safety: yellow, difficulty: apprentice}
+      - {slug: burn-prevention-kitchen, title: Kitchen Burn Prevention, safety: green, difficulty: novice}
+  knowledge:
+    target: 30
+    topics:
+      - {slug: lettering-signwriting, title: Lettering and Signwriting, safety: green, difficulty: novice}
+      - {slug: perspective-drawing, title: Perspective Drawing, safety: green, difficulty: novice}
+      - {slug: technical-drawing, title: Technical Drawing and Projection, safety: green, difficulty: apprentice}
+      - {slug: printing-inks, title: Making Printing Inks, safety: yellow, difficulty: apprentice}
+      - {slug: calligraphy, title: Calligraphy, safety: green, difficulty: novice}
+      - {slug: paper-archive-preservation, title: Preserving Paper Records, safety: green, difficulty: novice}
+      - {slug: teaching-numeracy, title: Teaching Numeracy, safety: green, difficulty: novice}
+      - {slug: learning-second-language, title: Learning a Second Language, safety: green, difficulty: novice}
+      - {slug: basic-sign-language, title: Basic Sign Language, safety: green, difficulty: novice}
+      - {slug: simple-wind-instruments, title: Simple Wind Instruments, safety: green, difficulty: apprentice}
+      - {slug: chemical-photography, title: Chemical Photography, safety: yellow, difficulty: apprentice}
+      - {slug: local-news-bulletins, title: Local News Bulletins, safety: green, difficulty: novice}
+      - {slug: designing-experiments, title: Designing an Experiment, safety: green, difficulty: novice}
+      - {slug: field-statistics, title: Statistics for Field Data, safety: green, difficulty: apprentice}
+      - {slug: woodcut-printmaking, title: Woodcut Printmaking, safety: green, difficulty: novice}
+      - {slug: metal-etching, title: Etching Metal Plates, safety: yellow, difficulty: apprentice}
+      - {slug: stringed-instrument-making, title: Stringed Instrument Making, safety: green, difficulty: journeyman}
+      - {slug: public-records-keeping, title: Keeping Public Records, safety: green, difficulty: novice}
+  society:
+    target: 28
+    topics:
+      - {slug: restorative-circles, title: Restorative Justice Circles, safety: green, difficulty: apprentice}
+      - {slug: voting-systems, title: Voting Systems and Counting, safety: green, difficulty: apprentice}
+      - {slug: public-meetings, title: Running Public Meetings, safety: green, difficulty: novice}
+      - {slug: household-budgeting, title: Household Budgeting, safety: green, difficulty: novice}
+      - {slug: cooperatives, title: Cooperative Enterprises, safety: green, difficulty: apprentice}
+      - {slug: mutual-aid-funds, title: Mutual Aid Funds, safety: green, difficulty: apprentice}
+      - {slug: land-tenure, title: Land Tenure and Commons, safety: green, difficulty: apprentice}
+      - {slug: managing-commons, title: Managing Common Resources, safety: green, difficulty: apprentice}
+      - {slug: community-safety-planning, title: Community Safety Planning, safety: green, difficulty: apprentice}
+      - {slug: public-health-communication, title: Public Health Communication, safety: green, difficulty: apprentice}
+      - {slug: workplace-organising, title: Workplace Organising, safety: green, difficulty: novice}
+      - {slug: writing-agreements, title: Writing Clear Agreements, safety: green, difficulty: novice}
+      - {slug: crisis-decisions, title: Decisions Under Crisis, safety: green, difficulty: apprentice}
+      - {slug: emergency-information, title: Information in Emergencies, safety: green, difficulty: novice}
+      - {slug: community-census, title: Community Census Methods, safety: green, difficulty: apprentice}
+      - {slug: participatory-budgeting, title: Participatory Budgeting, safety: green, difficulty: apprentice}
+  chemistry:
+    target: 30
+    topics:
+      - {slug: volumetric-titration, title: Volumetric Titration, safety: green, difficulty: apprentice}
+      - {slug: gravimetric-analysis, title: Gravimetric Analysis, safety: green, difficulty: apprentice}
+      - {slug: buffer-preparation, title: Preparing Buffer Solutions, safety: green, difficulty: apprentice}
+      - {slug: ph-measurement, title: Measuring pH, safety: green, difficulty: novice}
+      - {slug: lab-glassware-cleaning, title: Cleaning Laboratory Glassware, safety: green, difficulty: novice}
+      - {slug: reagent-storage-labelling, title: Reagent Storage and Labelling, safety: yellow, difficulty: apprentice}
+      - {slug: fume-hood-practice, title: Fume Hood Practice, safety: yellow, difficulty: apprentice}
+      - {slug: caustic-solution-preparation, title: Preparing Caustic Solutions, safety: yellow, difficulty: apprentice}
+      - {slug: precipitation-reactions, title: Precipitation Reactions, safety: green, difficulty: novice}
+      - {slug: electrolysis-of-water, title: Electrolysis of Water, safety: yellow, difficulty: apprentice}
+      - {slug: ion-exchange-resins, title: Ion-Exchange Resins, safety: green, difficulty: apprentice}
+      - {slug: melting-point-determination, title: Melting Point Determination, safety: green, difficulty: apprentice}
+  biology:
+    target: 30
+    topics:
+      - {slug: seed-viability-testing, title: Seed Viability Testing, safety: green, difficulty: novice}
+      - {slug: plant-breeding-selection, title: Plant Breeding by Selection, safety: green, difficulty: apprentice}
+      - {slug: bird-surveys, title: Bird Surveys, safety: green, difficulty: novice}
+      - {slug: insect-pest-biology, title: Insect Pest Biology, safety: green, difficulty: apprentice}
+      - {slug: fish-hatchery-biology, title: Fish Hatchery Biology, safety: green, difficulty: apprentice}
+      - {slug: ecological-succession, title: Ecological Succession, safety: green, difficulty: apprentice}
+      - {slug: nitrogen-cycle-practice, title: The Nitrogen Cycle in Practice, safety: green, difficulty: apprentice}
+      - {slug: biodiversity-inventory, title: Biodiversity Inventory, safety: green, difficulty: apprentice}
+      - {slug: invasive-species-control, title: Invasive Species Control, safety: yellow, difficulty: apprentice}
+      - {slug: specimen-staining, title: Staining Specimens, safety: yellow, difficulty: apprentice}
+      - {slug: gram-staining, title: Gram Staining, safety: yellow, difficulty: apprentice}
+      - {slug: yeast-culture, title: Yeast Culture and Propagation, safety: green, difficulty: novice}
+      - {slug: parasitology-field-hygiene, title: Parasites and Field Hygiene, safety: yellow, difficulty: apprentice}
+  silicon:
+    target: 26
+    topics:
+      - {slug: crystal-orientation, title: Crystal Orientation and Cleaving, safety: green, difficulty: apprentice}
+      - {slug: rca-wafer-cleaning, title: RCA Wafer Cleaning, safety: yellow, difficulty: apprentice}
+      - {slug: ion-implantation-overview, title: Ion Implantation Overview, safety: red, difficulty: master}
+      - {slug: cvd-silicon-deposition, title: Chemical Vapour Deposition of Silicon, safety: red, difficulty: master}
+      - {slug: surface-profilometry, title: Surface Profilometry, safety: green, difficulty: apprentice}
+      - {slug: photoresist-processing, title: Photoresist Processing, safety: yellow, difficulty: apprentice}
+      - {slug: silicon-etch-chemistry, title: Silicon Etch Chemistry, safety: red, difficulty: journeyman}
+      - {slug: diffusion-furnace-operation, title: Diffusion Furnace Operation, safety: red, difficulty: master}
+      - {slug: silicon-solar-cells, title: Silicon Solar Cell Structure, safety: green, difficulty: apprentice}
+      - {slug: mosfet-fundamentals, title: MOSFET Fundamentals, safety: green, difficulty: apprentice}
+      - {slug: semiconductor-band-theory, title: Semiconductor Band Theory, safety: green, difficulty: apprentice}
+      - {slug: photomask-design, title: Photomask Design, safety: green, difficulty: apprentice}
+      - {slug: die-attach-bonding, title: Die Attach and Wire Bonding, safety: yellow, difficulty: journeyman}
+  ship:
+    target: 30
+    topics:
+      - {slug: standing-running-rigging, title: Standing and Running Rigging, safety: green, difficulty: apprentice}
+      - {slug: sail-making, title: Sail Making, safety: green, difficulty: apprentice}
+      - {slug: anchoring-techniques, title: Anchors and Anchoring, safety: yellow, difficulty: apprentice}
+      - {slug: plywood-boat-building, title: Plywood Boat Building, safety: green, difficulty: apprentice}
+      - {slug: antifouling-coatings, title: Hull Coatings and Antifouling, safety: yellow, difficulty: apprentice}
+      - {slug: caulking-seams, title: Caulking Planked Hulls, safety: green, difficulty: apprentice}
+      - {slug: fibreglass-laminating, title: Fibreglass Laminating, safety: yellow, difficulty: journeyman}
+      - {slug: keel-construction, title: Keel Construction, safety: green, difficulty: journeyman}
+      - {slug: mast-spar-making, title: Mast and Spar Making, safety: green, difficulty: journeyman}
+      - {slug: lifesaving-equipment, title: Lifejackets and Lifebuoys, safety: yellow, difficulty: apprentice}
+      - {slug: marine-electrical-systems, title: Marine Electrical Systems, safety: yellow, difficulty: apprentice}
+      - {slug: slipways-docking, title: Slipways and Docking, safety: yellow, difficulty: journeyman}
+  computers:
+    target: 30
+    topics:
+      - {slug: shell-scripting, title: Shell Scripting, safety: green, difficulty: novice}
+      - {slug: version-control-git, title: Version Control with Git, safety: green, difficulty: novice}
+      - {slug: relational-database-design, title: Relational Database Design, safety: green, difficulty: apprentice}
+      - {slug: sql-queries, title: SQL Queries, safety: green, difficulty: apprentice}
+      - {slug: http-web-services, title: HTTP and Web Services, safety: green, difficulty: apprentice}
+      - {slug: password-key-management, title: Password and Key Management, safety: green, difficulty: apprentice}
+      - {slug: backup-321, title: The 3-2-1 Backup Rule, safety: green, difficulty: novice}
+      - {slug: microcontroller-gpio-timers, title: Microcontroller GPIO and Timers, safety: yellow, difficulty: apprentice}
+      - {slug: sensor-interfacing, title: Interfacing Sensors, safety: yellow, difficulty: apprentice}
+      - {slug: digital-signal-basics, title: Digital Signal Processing Basics, safety: green, difficulty: journeyman}
+      - {slug: software-licensing, title: Software Licences, safety: green, difficulty: novice}
+      - {slug: computer-repair-diagnosis, title: Computer Repair and Diagnosis, safety: yellow, difficulty: apprentice}
+  quantum:
+    target: 22
+    topics:
+      - {slug: quantum-control-electronics, title: Quantum Control Electronics, safety: green, difficulty: journeyman}
+      - {slug: readout-resonators, title: Readout Resonators, safety: green, difficulty: journeyman}
+      - {slug: quantum-error-mitigation, title: Quantum Error Mitigation, safety: green, difficulty: master}
+      - {slug: superconducting-qubit-design, title: Superconducting Qubit Design, safety: green, difficulty: master}
+      - {slug: quantum-random-numbers, title: Quantum Random Number Generation, safety: green, difficulty: apprentice}
+      - {slug: quantum-key-distribution, title: Quantum Key Distribution Basics, safety: green, difficulty: journeyman}
+proposed_domains:
+  textiles:
+    status: proposed
+    title: Textiles & Fibre
+    description: Fibre, spinning, weaving, knitting, sewing and dyeing
+    icon: checkroom
+    color: "#6D4C41"
+    target: 6
+    topics:
+      - {slug: hand-spinning, title: Hand Spinning, safety: green, difficulty: novice}
+      - {slug: frame-looms-tablet-weaving, title: Frame Looms and Tablet Weaving, safety: green, difficulty: apprentice}
+      - {slug: fibre-retting-processing, title: Retting and Fibre Processing, safety: yellow, difficulty: apprentice}
+      - {slug: knitting-crochet, title: Knitting and Crochet, safety: green, difficulty: novice}
+      - {slug: hand-sewing-garments, title: Hand Sewing Garments, safety: green, difficulty: novice}
+      - {slug: textile-mordants-dyeing, title: Mordants and Textile Dyeing, safety: yellow, difficulty: apprentice}
+  navigation:
+    status: proposed
+    title: Navigation
+    description: Position, bearing, charts, tides and celestial reckoning
+    icon: explore
+    color: "#1565C0"
+    target: 6
+    topics:
+      - {slug: dead-reckoning, title: Dead Reckoning, safety: green, difficulty: novice}
+      - {slug: navigation-by-stars, title: Navigation by the Stars, safety: green, difficulty: apprentice}
+      - {slug: magnetic-compass-use, title: Magnetic Compass Use and Deviation, safety: green, difficulty: novice}
+      - {slug: reading-nautical-charts, title: Reading Nautical Charts, safety: green, difficulty: novice}
+      - {slug: tide-prediction, title: Tides and Tidal Prediction, safety: green, difficulty: apprentice}
+      - {slug: map-compass-navigation, title: Map and Compass Navigation, safety: green, difficulty: novice}
+  food:
+    status: proposed
+    title: Food & Cooking
+    description: Fermentation, drying, smoking, bread and safe handling
+    icon: restaurant
+    color: "#AD1457"
+    target: 4
+    topics:
+      - {slug: sourdough-bread, title: Sourdough and Bread Making, safety: green, difficulty: novice}
+      - {slug: drying-food, title: Drying and Dehydrating Food, safety: green, difficulty: novice}
+      - {slug: smoking-food, title: Smoking Food Safely, safety: yellow, difficulty: apprentice}
+      - {slug: food-safety-temperatures, title: Food Safety Temperatures, safety: green, difficulty: novice}
+  timekeeping:
+    status: proposed
+    title: Timekeeping
+    description: Sundials, water clocks, mechanical clocks and calendars
+    icon: schedule
+    color: "#5D4037"
+    target: 4
+    topics:
+      - {slug: building-a-sundial, title: Building a Sundial, safety: green, difficulty: novice}
+      - {slug: water-clocks, title: Water Clocks, safety: green, difficulty: apprentice}
+      - {slug: mechanical-clocks, title: Mechanical Clocks, safety: green, difficulty: journeyman}
+      - {slug: calendars-reckoning, title: Calendars and Calendar Reckoning, safety: green, difficulty: novice}
